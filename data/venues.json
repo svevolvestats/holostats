@@ -17097,6 +17097,53 @@
   ],
   "カードショップ竜星のPAO秋葉原ロケット無線店": [
     {
+      "date": "2026-11-24",
+      "event_id": "1830174",
+      "participants": 32,
+      "top8": [
+        {
+          "friend_code": "HUXEP",
+          "deck_id": "JXGUC",
+          "rank": 1
+        },
+        {
+          "friend_code": "LJBSA",
+          "deck_id": "1HE6E4",
+          "rank": 2
+        },
+        {
+          "friend_code": "SUKIU",
+          "deck_id": "H45R6",
+          "rank": 3
+        },
+        {
+          "friend_code": "NIGZA",
+          "deck_id": "2D1952",
+          "rank": 4
+        },
+        {
+          "friend_code": "JSSTO",
+          "deck_id": "UMLTW",
+          "rank": 5
+        },
+        {
+          "friend_code": "YMKMF",
+          "deck_id": "CZCS0",
+          "rank": 6
+        },
+        {
+          "friend_code": "FNKLY",
+          "deck_id": "1KL9BE",
+          "rank": 7
+        },
+        {
+          "friend_code": "FBKDK",
+          "deck_id": "2036T2",
+          "rank": 8
+        }
+      ]
+    },
+    {
       "date": "2026-09-24",
       "event_id": "1740105",
       "participants": 32,
@@ -36693,6 +36740,53 @@
     }
   ],
   "シーガル仙台駅前本店": [
+    {
+      "date": "2026-11-30",
+      "event_id": "1798358",
+      "participants": 13,
+      "top8": [
+        {
+          "friend_code": "HJNFC",
+          "deck_id": "DKWAL",
+          "rank": 1
+        },
+        {
+          "friend_code": "IMIOW",
+          "deck_id": "1YHQ32",
+          "rank": 2
+        },
+        {
+          "friend_code": "VMKLW",
+          "deck_id": "2T1L5W",
+          "rank": 3
+        },
+        {
+          "friend_code": "DWHRO",
+          "deck_id": "ZF44Y",
+          "rank": 4
+        },
+        {
+          "friend_code": "NERJB",
+          "deck_id": "1S2V8G",
+          "rank": 5
+        },
+        {
+          "friend_code": "EPTTQ",
+          "deck_id": "QPUG4",
+          "rank": 6
+        },
+        {
+          "friend_code": "JAVWI",
+          "deck_id": "14YFXS",
+          "rank": 7
+        },
+        {
+          "friend_code": "VXGEI",
+          "deck_id": "EYMJL",
+          "rank": 8
+        }
+      ]
+    },
     {
       "date": "2026-11-28",
       "event_id": "1798357",
@@ -57791,6 +57885,53 @@
   ],
   "ホビーステーション 津田沼店": [
     {
+      "date": "2026-11-29",
+      "event_id": "1816875",
+      "participants": 47,
+      "top8": [
+        {
+          "friend_code": "UKBHD",
+          "deck_id": "10DDV6",
+          "rank": 1
+        },
+        {
+          "friend_code": "AYXVT",
+          "deck_id": "188T1N",
+          "rank": 2
+        },
+        {
+          "friend_code": "SYRRM",
+          "deck_id": "1WB89J",
+          "rank": 3
+        },
+        {
+          "friend_code": "GJURV",
+          "deck_id": "PQGE0",
+          "rank": 4
+        },
+        {
+          "friend_code": "XRYFZ",
+          "deck_id": "EU5YY",
+          "rank": 5
+        },
+        {
+          "friend_code": "CZVUH",
+          "deck_id": "ER0YL",
+          "rank": 6
+        },
+        {
+          "friend_code": "KIFSX",
+          "deck_id": "NUD2Y",
+          "rank": 7
+        },
+        {
+          "friend_code": "BFMFF",
+          "deck_id": "BC2JQ",
+          "rank": 8
+        }
+      ]
+    },
+    {
       "date": "2026-11-15",
       "event_id": "1816874",
       "participants": 39,
@@ -57929,6 +58070,55 @@
         {
           "friend_code": "USOBH",
           "deck_id": "CWK3N",
+          "rank": 8
+        }
+      ]
+    }
+  ],
+  "ホビーステーション 金沢店": [
+    {
+      "date": "2026-11-30",
+      "event_id": "1821556",
+      "participants": 19,
+      "top8": [
+        {
+          "friend_code": "JWGFY",
+          "deck_id": "US6FE",
+          "rank": 1
+        },
+        {
+          "friend_code": "XCBXB",
+          "deck_id": "HYG76",
+          "rank": 2
+        },
+        {
+          "friend_code": "OLCXA",
+          "deck_id": "291KTA",
+          "rank": 3
+        },
+        {
+          "friend_code": "WYVON",
+          "deck_id": "2S2FWU",
+          "rank": 4
+        },
+        {
+          "friend_code": "QPCYJ",
+          "deck_id": "1EEVPN",
+          "rank": 5
+        },
+        {
+          "friend_code": "PGINT",
+          "deck_id": "GMYCQ",
+          "rank": 6
+        },
+        {
+          "friend_code": "VOLPM",
+          "deck_id": "1A70VA",
+          "rank": 7
+        },
+        {
+          "friend_code": "XCJJL",
+          "deck_id": "10F2WG",
           "rank": 8
         }
       ]
