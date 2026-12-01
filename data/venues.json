@@ -24945,6 +24945,53 @@
   ],
   "カードラボなんば店": [
     {
+      "date": "2026-12-01",
+      "event_id": "1845093",
+      "participants": 32,
+      "top8": [
+        {
+          "friend_code": "ECTGD",
+          "deck_id": "JWG3J",
+          "rank": 1
+        },
+        {
+          "friend_code": "OHEFS",
+          "deck_id": "2R0VMS",
+          "rank": 2
+        },
+        {
+          "friend_code": "LPASG",
+          "deck_id": "WZT84",
+          "rank": 3
+        },
+        {
+          "friend_code": "NBHCM",
+          "deck_id": "SGTAY",
+          "rank": 4
+        },
+        {
+          "friend_code": "CQFQQ",
+          "deck_id": "16F7CQ",
+          "rank": 5
+        },
+        {
+          "friend_code": "XZKWB",
+          "deck_id": "1NWKKA",
+          "rank": 6
+        },
+        {
+          "friend_code": "GKAPS",
+          "deck_id": "1PDEMW",
+          "rank": 7
+        },
+        {
+          "friend_code": "TMTTR",
+          "deck_id": "1A2BU8",
+          "rank": 8
+        }
+      ]
+    },
+    {
       "date": "2026-11-02",
       "event_id": "1798408",
       "participants": 32,
