@@ -34448,6 +34448,53 @@
   ],
   "カードラボ静岡店": [
     {
+      "date": "2026-12-01",
+      "event_id": "1839169",
+      "participants": 15,
+      "top8": [
+        {
+          "friend_code": "GBYGP",
+          "deck_id": "2Z1HTS",
+          "rank": 1
+        },
+        {
+          "friend_code": "NHVFC",
+          "deck_id": "9HXJ0",
+          "rank": 2
+        },
+        {
+          "friend_code": "LFLPO",
+          "deck_id": "D8BR2",
+          "rank": 3
+        },
+        {
+          "friend_code": "IBJFO",
+          "deck_id": "MAVB6",
+          "rank": 4
+        },
+        {
+          "friend_code": "TEVNJ",
+          "deck_id": "358AK",
+          "rank": 5
+        },
+        {
+          "friend_code": "XMNVW",
+          "deck_id": "1TLGUC",
+          "rank": 6
+        },
+        {
+          "friend_code": "XNQKV",
+          "deck_id": "18VJBW",
+          "rank": 7
+        },
+        {
+          "friend_code": "HPOYM",
+          "deck_id": "1JA7DN",
+          "rank": 8
+        }
+      ]
+    },
+    {
       "date": "2026-11-19",
       "event_id": "1807288",
       "participants": 21,
@@ -49450,6 +49497,53 @@
   ],
   "ドラゴンスター池袋店": [
     {
+      "date": "2026-12-01",
+      "event_id": "1848416",
+      "participants": 38,
+      "top8": [
+        {
+          "friend_code": "CACIU",
+          "deck_id": "1Y9G16",
+          "rank": 1
+        },
+        {
+          "friend_code": "DAAWD",
+          "deck_id": "15FCU4",
+          "rank": 2
+        },
+        {
+          "friend_code": "SXUDT",
+          "deck_id": "1M1PXS",
+          "rank": 3
+        },
+        {
+          "friend_code": "RUPMW",
+          "deck_id": "1D24ZJ",
+          "rank": 4
+        },
+        {
+          "friend_code": "HUXEP",
+          "deck_id": "2A4DG8",
+          "rank": 5
+        },
+        {
+          "friend_code": "KCFUS",
+          "deck_id": "13Y296",
+          "rank": 6
+        },
+        {
+          "friend_code": "CPQOU",
+          "deck_id": "VMK0G",
+          "rank": 7
+        },
+        {
+          "friend_code": "YSLYF",
+          "deck_id": "MV5LY",
+          "rank": 8
+        }
+      ]
+    },
+    {
       "date": "2026-11-12",
       "event_id": "1800132",
       "participants": 47,
@@ -56870,6 +56964,53 @@
     }
   ],
   "ホビーステーション 仙台駅前店": [
+    {
+      "date": "2026-12-01",
+      "event_id": "1858641",
+      "participants": 12,
+      "top8": [
+        {
+          "friend_code": "KTTDK",
+          "deck_id": "ZUA9A",
+          "rank": 1
+        },
+        {
+          "friend_code": "NCWIQ",
+          "deck_id": "1CRL3J",
+          "rank": 2
+        },
+        {
+          "friend_code": "IMIOW",
+          "deck_id": "JW67N",
+          "rank": 3
+        },
+        {
+          "friend_code": "JAVWI",
+          "deck_id": "1CKPNL",
+          "rank": 3
+        },
+        {
+          "friend_code": "FHWDB",
+          "deck_id": "A34NL",
+          "rank": 5
+        },
+        {
+          "friend_code": "HIWSP",
+          "deck_id": "10YEDA",
+          "rank": 6
+        },
+        {
+          "friend_code": "LWLPK",
+          "deck_id": "1BAU9A",
+          "rank": 7
+        },
+        {
+          "friend_code": "MXFYQ",
+          "deck_id": "1ELNRW",
+          "rank": 8
+        }
+      ]
+    },
     {
       "date": "2026-11-24",
       "event_id": "1812197",
