@@ -9494,6 +9494,53 @@
   ],
   "アメニティードリーム横浜店": [
     {
+      "date": "2026-12-02",
+      "event_id": "1870637",
+      "participants": 26,
+      "top8": [
+        {
+          "friend_code": "VFVWK",
+          "deck_id": "284LXE",
+          "rank": 1
+        },
+        {
+          "friend_code": "TCVLS",
+          "deck_id": "DBCUU",
+          "rank": 2
+        },
+        {
+          "friend_code": "XWRNT",
+          "deck_id": "MY9W8",
+          "rank": 3
+        },
+        {
+          "friend_code": "UREUN",
+          "deck_id": "BAQ7N",
+          "rank": 4
+        },
+        {
+          "friend_code": "KUSMJ",
+          "deck_id": "KV8AY",
+          "rank": 5
+        },
+        {
+          "friend_code": "ERKZJ",
+          "deck_id": "1FU236",
+          "rank": 6
+        },
+        {
+          "friend_code": "RZTZP",
+          "deck_id": "1NG14Y",
+          "rank": 7
+        },
+        {
+          "friend_code": "MWGDT",
+          "deck_id": "9ZF2C",
+          "rank": 8
+        }
+      ]
+    },
+    {
       "date": "2026-11-25",
       "event_id": "1827235",
       "participants": 16,
