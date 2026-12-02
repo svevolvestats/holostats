@@ -1,0 +1,473 @@
+{
+  "_split_suggestions": {
+    "2e297e": {
+      "name": "2e297e",
+      "oshi_id": "hBP01-008",
+      "n": 34,
+      "pairs": [
+        {
+          "xs": [
+            {
+              "name": "hBP02-079",
+              "card_name": "爆発の魔法",
+              "ratio": 35
+            }
+          ],
+          "drops": [
+            {
+              "y": "hSD01-018",
+              "y_name": "サブパソコン",
+              "y_ratio": 44,
+              "co_occur_pct": 3,
+              "diff_pct": -55
+            }
+          ]
+        },
+        {
+          "xs": [
+            {
+              "name": "hBP09-098",
+              "card_name": "スイカバブル",
+              "ratio": 32
+            }
+          ],
+          "drops": [
+            {
+              "y": "hBP02-079",
+              "y_name": "爆発の魔法",
+              "y_ratio": 35,
+              "co_occur_pct": 0,
+              "diff_pct": -52
+            }
+          ]
+        }
+      ]
+    },
+    "d86a49": {
+      "name": "d86a49",
+      "oshi_id": "hBP09-004",
+      "n": 33,
+      "pairs": [
+        {
+          "xs": [
+            {
+              "name": "hBP09-040",
+              "card_name": "カエラ・コヴァルスキア",
+              "ratio": 85
+            },
+            {
+              "name": "hBP09-098",
+              "card_name": "スイカバブル",
+              "ratio": 82
+            }
+          ],
+          "drops": [
+            {
+              "y": "hBP07-092",
+              "y_name": "アーカイブパソコン",
+              "y_ratio": 24,
+              "co_occur_pct": 12,
+              "diff_pct": -66
+            }
+          ]
+        },
+        {
+          "xs": [
+            {
+              "name": "hBP08-094",
+              "card_name": "パパは仕事を辞める",
+              "ratio": 15
+            }
+          ],
+          "drops": [
+            {
+              "y": "hBP01-108",
+              "y_name": "じゃあ敵だね",
+              "y_ratio": 45,
+              "co_occur_pct": 0,
+              "diff_pct": -54
+            }
+          ]
+        },
+        {
+          "xs": [
+            {
+              "name": "hSD01-016",
+              "card_name": "春先のどか",
+              "ratio": 27
+            }
+          ],
+          "drops": [
+            {
+              "y": "hBP09-098",
+              "y_name": "スイカバブル",
+              "y_ratio": 82,
+              "co_occur_pct": 12,
+              "diff_pct": -51
+            }
+          ]
+        }
+      ]
+    },
+    "5fe61c": {
+      "name": "5fe61c",
+      "oshi_id": "hBP07-003",
+      "n": 32,
+      "pairs": [
+        {
+          "xs": [
+            {
+              "name": "hBP08-091",
+              "card_name": "クリエイターパソコン",
+              "ratio": 16
+            }
+          ],
+          "drops": [
+            {
+              "y": "hBP05-074",
+              "y_name": "フレンドリーパソコン",
+              "y_ratio": 72,
+              "co_occur_pct": 0,
+              "diff_pct": -85
+            }
+          ]
+        },
+        {
+          "xs": [
+            {
+              "name": "hBP02-101",
+              "card_name": "ミオファ",
+              "ratio": 16
+            }
+          ],
+          "drops": [
+            {
+              "y": "hBP01-108",
+              "y_name": "じゃあ敵だね",
+              "y_ratio": 47,
+              "co_occur_pct": 0,
+              "diff_pct": -56
+            }
+          ]
+        }
+      ]
+    },
+    "c20789": {
+      "name": "c20789",
+      "oshi_id": "hBP06-003",
+      "n": 32,
+      "pairs": [
+        {
+          "xs": [
+            {
+              "name": "hBP06-085",
+              "card_name": "フェイバリットパソコン",
+              "ratio": 31
+            },
+            {
+              "name": "hBP08-102",
+              "card_name": "クールなパーカー",
+              "ratio": 31
+            }
+          ],
+          "drops": [
+            {
+              "y": "hBP01-114",
+              "y_name": "石の斧",
+              "y_ratio": 62,
+              "co_occur_pct": 0,
+              "diff_pct": -91
+            }
+          ]
+        },
+        {
+          "xs": [
+            {
+              "name": "hBP05-080",
+              "card_name": "SorAZセレブレーション",
+              "ratio": 16
+            }
+          ],
+          "drops": [
+            {
+              "y": "hSD01-016",
+              "y_name": "春先のどか",
+              "y_ratio": 56,
+              "co_occur_pct": 0,
+              "diff_pct": -67
+            }
+          ]
+        },
+        {
+          "xs": [
+            {
+              "name": "hBP07-092",
+              "card_name": "アーカイブパソコン",
+              "ratio": 16
+            }
+          ],
+          "drops": [
+            {
+              "y": "hSD01-016",
+              "y_name": "春先のどか",
+              "y_ratio": 56,
+              "co_occur_pct": 0,
+              "diff_pct": -67
+            }
+          ]
+        },
+        {
+          "xs": [
+            {
+              "name": "hSD06-011",
+              "card_name": "ﾁｬｷ丸",
+              "ratio": 28
+            }
+          ],
+          "drops": [
+            {
+              "y": "hSD01-016",
+              "y_name": "春先のどか",
+              "y_ratio": 56,
+              "co_occur_pct": 3,
+              "diff_pct": -63
+            }
+          ]
+        },
+        {
+          "xs": [
+            {
+              "name": "hSD01-017",
+              "card_name": "マネちゃん",
+              "ratio": 16
+            }
+          ],
+          "drops": [
+            {
+              "y": "hSD14-010",
+              "y_name": "holoAN",
+              "y_ratio": 72,
+              "co_occur_pct": 3,
+              "diff_pct": -61
+            }
+          ]
+        }
+      ]
+    },
+    "f82d58": {
+      "name": "f82d58",
+      "oshi_id": "hBP09-001",
+      "n": 27,
+      "pairs": [
+        {
+          "xs": [
+            {
+              "name": "hBP05-080",
+              "card_name": "SorAZセレブレーション",
+              "ratio": 37
+            }
+          ],
+          "drops": [
+            {
+              "y": "hBP01-114",
+              "y_name": "石の斧",
+              "y_ratio": 41,
+              "co_occur_pct": 0,
+              "diff_pct": -65
+            }
+          ]
+        }
+      ]
+    },
+    "2fe247": {
+      "name": "2fe247",
+      "oshi_id": "hBP06-004",
+      "n": 25,
+      "pairs": [
+        {
+          "xs": [
+            {
+              "name": "hSD09-007",
+              "card_name": "不知火フレア",
+              "ratio": 24
+            }
+          ],
+          "drops": [
+            {
+              "y": "hBP06-090",
+              "y_name": "ブルームステージ",
+              "y_ratio": 76,
+              "co_occur_pct": 8,
+              "diff_pct": -56
+            }
+          ]
+        }
+      ]
+    },
+    "798d47": {
+      "name": "798d47",
+      "oshi_id": "hBP09-003",
+      "n": 18,
+      "pairs": [
+        {
+          "xs": [
+            {
+              "name": "hBP01-108",
+              "card_name": "じゃあ敵だね",
+              "ratio": 61
+            }
+          ],
+          "drops": [
+            {
+              "y": "hBP03-088",
+              "y_name": "凸待ち",
+              "y_ratio": 22,
+              "co_occur_pct": 0,
+              "diff_pct": -57
+            }
+          ]
+        },
+        {
+          "xs": [
+            {
+              "name": "hBP09-098",
+              "card_name": "スイカバブル",
+              "ratio": 50
+            }
+          ],
+          "drops": [
+            {
+              "y": "hSD14-010",
+              "y_name": "holoAN",
+              "y_ratio": 50,
+              "co_occur_pct": 11,
+              "diff_pct": -56
+            }
+          ]
+        },
+        {
+          "xs": [
+            {
+              "name": "hSD14-010",
+              "card_name": "holoAN",
+              "ratio": 50
+            }
+          ],
+          "drops": [
+            {
+              "y": "hBP09-098",
+              "y_name": "スイカバブル",
+              "y_ratio": 50,
+              "co_occur_pct": 11,
+              "diff_pct": -56
+            }
+          ]
+        },
+        {
+          "xs": [
+            {
+              "name": "hBP05-080",
+              "card_name": "SorAZセレブレーション",
+              "ratio": 56
+            }
+          ],
+          "drops": [
+            {
+              "y": "hSD01-016",
+              "y_name": "春先のどか",
+              "y_ratio": 22,
+              "co_occur_pct": 0,
+              "diff_pct": -50
+            }
+          ]
+        }
+      ]
+    },
+    "d820b6": {
+      "name": "d820b6",
+      "oshi_id": "hBP04-002",
+      "n": 13,
+      "pairs": [
+        {
+          "xs": [
+            {
+              "name": "hBP07-099",
+              "card_name": "ブヒー！",
+              "ratio": 38
+            },
+            {
+              "name": "hSD01-016",
+              "card_name": "春先のどか",
+              "ratio": 38
+            },
+            {
+              "name": "hBP09-062",
+              "card_name": "ムーナ・ホシノヴァ",
+              "ratio": 46
+            }
+          ],
+          "drops": [
+            {
+              "y": "hSD14-010",
+              "y_name": "holoAN",
+              "y_ratio": 62,
+              "co_occur_pct": 8,
+              "diff_pct": -68
+            },
+            {
+              "y": "hBP09-098",
+              "y_name": "スイカバブル",
+              "y_ratio": 54,
+              "co_occur_pct": 8,
+              "diff_pct": -55
+            }
+          ]
+        },
+        {
+          "xs": [
+            {
+              "name": "hBP07-094",
+              "card_name": "ギリわるロボ",
+              "ratio": 38
+            }
+          ],
+          "drops": [
+            {
+              "y": "hSD01-018",
+              "y_name": "サブパソコン",
+              "y_ratio": 69,
+              "co_occur_pct": 8,
+              "diff_pct": -80
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "auto_splits": [],
+  "merges": [
+    {
+      "_comment": "sources: list of auto_ids. oshi_id/member/name informational.",
+      "sources": [],
+      "oshi_id": "",
+      "member": "",
+      "name": ""
+    }
+  ],
+  "splits": [
+    {
+      "_comment": "source: single auto_id. rules applied in order; remainder kept. required: oracle_ids (cardno), NOT card names.",
+      "source": "",
+      "rules": [
+        {
+          "required": [],
+          "name": ""
+        },
+        {
+          "required": [],
+          "name": ""
+        }
+      ]
+    }
+  ]
+}
