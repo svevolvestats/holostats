@@ -57347,6 +57347,53 @@
   ],
   "ホビーステーション 川崎店": [
     {
+      "date": "2026-12-04",
+      "event_id": "1846127",
+      "participants": 15,
+      "top8": [
+        {
+          "friend_code": "EFCWY",
+          "deck_id": "HLK32",
+          "rank": 1
+        },
+        {
+          "friend_code": "DKTUQ",
+          "deck_id": "G31KJ",
+          "rank": 2
+        },
+        {
+          "friend_code": "HUXEP",
+          "deck_id": "2A4DG8",
+          "rank": 3
+        },
+        {
+          "friend_code": "HKJXK",
+          "deck_id": "222NZW",
+          "rank": 4
+        },
+        {
+          "friend_code": "CDFDF",
+          "deck_id": "1ZLWU4",
+          "rank": 5
+        },
+        {
+          "friend_code": "YXPAE",
+          "deck_id": "15W39E",
+          "rank": 6
+        },
+        {
+          "friend_code": "OLNVP",
+          "deck_id": "TUSDS",
+          "rank": 7
+        },
+        {
+          "friend_code": "VSDEQ",
+          "deck_id": "2R1X5N",
+          "rank": 8
+        }
+      ]
+    },
+    {
       "date": "2026-11-06",
       "event_id": "1800142",
       "participants": 25,
