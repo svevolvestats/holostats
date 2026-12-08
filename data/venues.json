@@ -18918,6 +18918,53 @@
   ],
   "カードショップ＠ほ～む。宮崎店": [
     {
+      "date": "2026-12-07",
+      "event_id": "1870711",
+      "participants": 17,
+      "top8": [
+        {
+          "friend_code": "KCGTC",
+          "deck_id": "2C1GBA",
+          "rank": 1
+        },
+        {
+          "friend_code": "WGGEP",
+          "deck_id": "286CJY",
+          "rank": 2
+        },
+        {
+          "friend_code": "OUDLY",
+          "deck_id": "C2WA8",
+          "rank": 3
+        },
+        {
+          "friend_code": "QFBUT",
+          "deck_id": "189H88",
+          "rank": 4
+        },
+        {
+          "friend_code": "UORMD",
+          "deck_id": "T56ZE",
+          "rank": 5
+        },
+        {
+          "friend_code": "RNOKN",
+          "deck_id": "272ENY",
+          "rank": 6
+        },
+        {
+          "friend_code": "RQDJY",
+          "deck_id": "1SSDM6",
+          "rank": 7
+        },
+        {
+          "friend_code": "GXBNO",
+          "deck_id": "1T8SCU",
+          "rank": 8
+        }
+      ]
+    },
+    {
       "date": "2026-09-28",
       "event_id": "1751889",
       "participants": 25,
