@@ -41588,6 +41588,53 @@
   ],
   "トレカショップ竜のしっぽ梅田NU茶屋町店": [
     {
+      "date": "2026-12-08",
+      "event_id": "1872554",
+      "participants": 19,
+      "top8": [
+        {
+          "friend_code": "GDQEN",
+          "deck_id": "1TNTGY",
+          "rank": 1
+        },
+        {
+          "friend_code": "BNKAR",
+          "deck_id": "113V7E",
+          "rank": 2
+        },
+        {
+          "friend_code": "HDJAK",
+          "deck_id": "1UK19W",
+          "rank": 3
+        },
+        {
+          "friend_code": "NHIYF",
+          "deck_id": "100228",
+          "rank": 4
+        },
+        {
+          "friend_code": "IVYIG",
+          "deck_id": "DMWWU",
+          "rank": 5
+        },
+        {
+          "friend_code": "DTHLU",
+          "deck_id": "1K9QQU",
+          "rank": 6
+        },
+        {
+          "friend_code": "VSULQ",
+          "deck_id": "19VLL8",
+          "rank": 7
+        },
+        {
+          "friend_code": "EFDRW",
+          "deck_id": "MHDU0",
+          "rank": 8
+        }
+      ]
+    },
+    {
       "date": "2026-11-29",
       "event_id": "1825187",
       "participants": 26,
