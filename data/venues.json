@@ -53044,6 +53044,53 @@
   ],
   "パピー弥富店": [
     {
+      "date": "2026-12-09",
+      "event_id": "1865749",
+      "participants": 9,
+      "top8": [
+        {
+          "friend_code": "OFLGO",
+          "deck_id": "SZNZJ",
+          "rank": 1
+        },
+        {
+          "friend_code": "QUZHP",
+          "deck_id": "EESW0",
+          "rank": 2
+        },
+        {
+          "friend_code": "XVQEZ",
+          "deck_id": "14YM1A",
+          "rank": 3
+        },
+        {
+          "friend_code": "AILFS",
+          "deck_id": "1L66AG",
+          "rank": 4
+        },
+        {
+          "friend_code": "KOFJC",
+          "deck_id": "3DQXC",
+          "rank": 5
+        },
+        {
+          "friend_code": "IHITK",
+          "deck_id": "1G2J1A",
+          "rank": 6
+        },
+        {
+          "friend_code": "RKRDA",
+          "deck_id": "1KVTKA",
+          "rank": 7
+        },
+        {
+          "friend_code": "EQRRE",
+          "deck_id": "1X8K96",
+          "rank": 8
+        }
+      ]
+    },
+    {
       "date": "2026-11-11",
       "event_id": "1815475",
       "participants": 12,
@@ -56922,6 +56969,53 @@
     }
   ],
   "ブックマーケット高岡店": [
+    {
+      "date": "2026-12-09",
+      "event_id": "1863888",
+      "participants": 20,
+      "top8": [
+        {
+          "friend_code": "XZMPI",
+          "deck_id": "1H0LYC",
+          "rank": 1
+        },
+        {
+          "friend_code": "BASKJ",
+          "deck_id": "EBT5E",
+          "rank": 2
+        },
+        {
+          "friend_code": "GCXFQ",
+          "deck_id": "X1VCG",
+          "rank": 3
+        },
+        {
+          "friend_code": "WXBMP",
+          "deck_id": "AQR36",
+          "rank": 4
+        },
+        {
+          "friend_code": "UKGCB",
+          "deck_id": "RSXTE",
+          "rank": 5
+        },
+        {
+          "friend_code": "OSXNF",
+          "deck_id": "GNEN0",
+          "rank": 6
+        },
+        {
+          "friend_code": "CRVTA",
+          "deck_id": "1RLULL",
+          "rank": 7
+        },
+        {
+          "friend_code": "FQXOD",
+          "deck_id": "1W1EN0",
+          "rank": 8
+        }
+      ]
+    },
     {
       "date": "2026-11-04",
       "event_id": "1803884",
