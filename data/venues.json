@@ -7853,6 +7853,55 @@
       ]
     }
   ],
+  "JapanTCGCenter吉祥寺駅北口店": [
+    {
+      "date": "2026-12-17",
+      "event_id": "1873229",
+      "participants": 24,
+      "top8": [
+        {
+          "friend_code": "ZVOSV",
+          "deck_id": "18PR0U",
+          "rank": 1
+        },
+        {
+          "friend_code": "UREUN",
+          "deck_id": "11284U",
+          "rank": 2
+        },
+        {
+          "friend_code": "NUJWR",
+          "deck_id": "1CLHAU",
+          "rank": 3
+        },
+        {
+          "friend_code": "PQWPX",
+          "deck_id": "YYRGQ",
+          "rank": 4
+        },
+        {
+          "friend_code": "AJPHB",
+          "deck_id": "A5QE0",
+          "rank": 5
+        },
+        {
+          "friend_code": "LJBSA",
+          "deck_id": "8WQZS",
+          "rank": 6
+        },
+        {
+          "friend_code": "VFVWK",
+          "deck_id": "XMTVS",
+          "rank": 7
+        },
+        {
+          "friend_code": "DOJCO",
+          "deck_id": "2P28WY",
+          "rank": 8
+        }
+      ]
+    }
+  ],
   "JapanTCGCenter錦糸町マルイ店": [
     {
       "date": "2026-12-09",
@@ -35674,6 +35723,53 @@
     }
   ],
   "カードラボ長野店": [
+    {
+      "date": "2026-12-17",
+      "event_id": "1845870",
+      "participants": 16,
+      "top8": [
+        {
+          "friend_code": "VHBGP",
+          "deck_id": "1N9DN0",
+          "rank": 1
+        },
+        {
+          "friend_code": "UBYDN",
+          "deck_id": "121AUY",
+          "rank": 2
+        },
+        {
+          "friend_code": "QYVBJ",
+          "deck_id": "ABLN8",
+          "rank": 3
+        },
+        {
+          "friend_code": "EYKNQ",
+          "deck_id": "E5YLL",
+          "rank": 4
+        },
+        {
+          "friend_code": "GAIFA",
+          "deck_id": "11U6JU",
+          "rank": 5
+        },
+        {
+          "friend_code": "LBLSZ",
+          "deck_id": "JFDGU",
+          "rank": 6
+        },
+        {
+          "friend_code": "OXXHB",
+          "deck_id": "C9B0Y",
+          "rank": 7
+        },
+        {
+          "friend_code": "ZEFLU",
+          "deck_id": "2J21NG",
+          "rank": 8
+        }
+      ]
+    },
     {
       "date": "2026-11-26",
       "event_id": "1804869",
