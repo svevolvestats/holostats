@@ -3,23 +3,23 @@
     "2e297e": {
       "name": "2e297e",
       "oshi_id": "hBP01-008",
-      "n": 34,
+      "n": 36,
       "pairs": [
         {
           "xs": [
             {
               "name": "hBP02-079",
               "card_name": "爆発の魔法",
-              "ratio": 35
+              "ratio": 36
             }
           ],
           "drops": [
             {
               "y": "hSD01-018",
               "y_name": "サブパソコン",
-              "y_ratio": 44,
+              "y_ratio": 42,
               "co_occur_pct": 3,
-              "diff_pct": -55
+              "diff_pct": -53
             }
           ]
         },
@@ -28,14 +28,14 @@
             {
               "name": "hBP09-098",
               "card_name": "スイカバブル",
-              "ratio": 32
+              "ratio": 31
             }
           ],
           "drops": [
             {
               "y": "hBP02-079",
               "y_name": "爆発の魔法",
-              "y_ratio": 35,
+              "y_ratio": 36,
               "co_occur_pct": 0,
               "diff_pct": -52
             }

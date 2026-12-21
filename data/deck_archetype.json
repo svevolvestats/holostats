@@ -75806,5 +75806,61 @@
     "period": "2026-12-01~2026-12-14",
     "oshi_id": "hBP03-006",
     "member": "戌神ころね"
+  },
+  "19HEN8:2026-11-29": {
+    "archetype_id": "9aa91c",
+    "archetype_name": "ムーナ・ホシノヴァ",
+    "era": "hBP09",
+    "period": "2026-11-15~2026-11-30",
+    "oshi_id": "hBP06-006",
+    "member": "ムーナ・ホシノヴァ"
+  },
+  "2C1GBA:2026-11-29": {
+    "archetype_id": "a3536f",
+    "archetype_name": "AZKi（フロンティアスピリット・AZKi）",
+    "era": "hBP09",
+    "period": "2026-11-15~2026-11-30",
+    "oshi_id": "hBP07-006",
+    "member": "AZKi"
+  },
+  "1AHKGU:2026-11-29": {
+    "archetype_id": "2e297e",
+    "archetype_name": "こぼ・かなえる",
+    "era": "hBP09",
+    "period": "2026-11-15~2026-11-30",
+    "oshi_id": "hBP01-008",
+    "member": "こぼ・かなえる"
+  },
+  "1W7LPE:2026-11-29": {
+    "archetype_id": "05594c",
+    "archetype_name": "角巻わため",
+    "era": "hBP09",
+    "period": "2026-11-15~2026-11-30",
+    "oshi_id": "hBP07-001",
+    "member": "角巻わため"
+  },
+  "13FDC0:2026-11-29": {
+    "archetype_id": "e1de6a",
+    "archetype_name": "オーロ・クロニー",
+    "era": "hBP09",
+    "period": "2026-11-15~2026-11-30",
+    "oshi_id": "hBP07-005",
+    "member": "オーロ・クロニー"
+  },
+  "BX41W:2026-11-29": {
+    "archetype_id": "10f30c",
+    "archetype_name": "常闇トワ",
+    "era": "hBP09",
+    "period": "2026-11-15~2026-11-30",
+    "oshi_id": "hBP09-005",
+    "member": "常闇トワ"
+  },
+  "1QVK8C:2026-11-29": {
+    "archetype_id": "51aac2",
+    "archetype_name": "FUWAMOCO",
+    "era": "hBP09",
+    "period": "2026-11-15~2026-11-30",
+    "oshi_id": "hBP08-003",
+    "member": "FUWAMOCO"
   }
 }

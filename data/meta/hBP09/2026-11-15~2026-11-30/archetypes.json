@@ -8,193 +8,193 @@
       "hBP09-059": {
         "avg": 4.0,
         "ratio": 1.0,
-        "rank": 0.39,
+        "rank": 0.427,
         "avg_when_used": 4.0
       },
       "hBP09-060": {
         "avg": 4.0,
         "ratio": 1.0,
-        "rank": 0.39,
+        "rank": 0.427,
         "avg_when_used": 4.0
       },
       "hBP06-095": {
         "avg": 4.0,
         "ratio": 1.0,
-        "rank": 0.39,
+        "rank": 0.427,
         "avg_when_used": 4.0
       },
       "hBP01-090": {
-        "avg": 3.981,
+        "avg": 3.9811,
         "ratio": 1.0,
-        "rank": 0.371,
+        "rank": 0.408,
         "avg_when_used": 3.98
       },
       "hBP01-088": {
-        "avg": 3.9238,
+        "avg": 3.9245,
         "ratio": 1.0,
-        "rank": 0.373,
+        "rank": 0.411,
         "avg_when_used": 3.92
       },
       "hBP01-104": {
-        "avg": 3.8952,
+        "avg": 3.8962,
         "ratio": 1.0,
-        "rank": 0.449,
+        "rank": 0.491,
         "avg_when_used": 3.9
       },
       "hBP08-054": {
-        "avg": 3.7143,
+        "avg": 3.7075,
         "ratio": 1.0,
-        "rank": 0.448,
+        "rank": 0.472,
         "avg_when_used": 3.71
       },
       "hBP06-049": {
-        "avg": 3.419,
+        "avg": 3.4151,
         "ratio": 1.0,
-        "rank": 0.372,
+        "rank": 0.4,
         "avg_when_used": 3.42
       },
       "hBP09-061": {
-        "avg": 3.2476,
+        "avg": 3.2547,
         "ratio": 1.0,
-        "rank": 0.4,
+        "rank": 0.456,
         "avg_when_used": 3.25
       },
       "hBP09-062": {
-        "avg": 3.0571,
+        "avg": 3.0566,
         "ratio": 1.0,
-        "rank": 0.356,
+        "rank": 0.391,
         "avg_when_used": 3.06
       },
       "hBP05-074": {
-        "avg": 2.1619,
+        "avg": 2.1604,
         "ratio": 1.0,
-        "rank": 0.327,
+        "rank": 0.357,
         "avg_when_used": 2.16
       },
       "hSD01-018": {
-        "avg": 1.6571,
-        "ratio": 0.8286,
-        "rank": 0.326,
+        "avg": 1.6604,
+        "ratio": 0.8302,
+        "rank": 0.375,
         "avg_when_used": 2.0
       },
       "hSD14-010": {
-        "avg": 1.5238,
-        "ratio": 0.5524,
-        "rank": 0.038,
+        "avg": 1.5094,
+        "ratio": 0.5472,
+        "rank": 0.0,
         "avg_when_used": 2.76
       },
       "hSD01-016": {
-        "avg": 1.2667,
-        "ratio": 0.4762,
+        "avg": 1.2547,
+        "ratio": 0.4717,
         "rank": 1.0,
         "avg_when_used": 2.66
       },
       "hBP07-094": {
-        "avg": 1.1905,
-        "ratio": 0.8286,
-        "rank": 0.469,
+        "avg": 1.1981,
+        "ratio": 0.8302,
+        "rank": 0.547,
         "avg_when_used": 1.44
       },
       "hBP06-053": {
-        "avg": 1.1048,
-        "ratio": 0.9714,
-        "rank": 0.361,
-        "avg_when_used": 1.14
+        "avg": 1.1132,
+        "ratio": 0.9717,
+        "rank": 0.442,
+        "avg_when_used": 1.15
       },
       "hBP01-108": {
-        "avg": 0.8571,
-        "ratio": 0.7048,
-        "rank": 0.065,
-        "avg_when_used": 1.22
+        "avg": 0.8585,
+        "ratio": 0.7075,
+        "rank": 0.101,
+        "avg_when_used": 1.21
       },
       "hBP06-090": {
-        "avg": 0.8381,
-        "ratio": 0.4952,
-        "rank": 0.28,
+        "avg": 0.8302,
+        "ratio": 0.4906,
+        "rank": 0.264,
         "avg_when_used": 1.69
       },
       "hBP09-098": {
-        "avg": 0.7619,
-        "ratio": 0.2857,
-        "rank": 0.948,
+        "avg": 0.7547,
+        "ratio": 0.283,
+        "rank": 0.957,
         "avg_when_used": 2.67
       },
       "hSD01-017": {
-        "avg": 0.3619,
-        "ratio": 0.2095,
-        "rank": 0.179,
-        "avg_when_used": 1.73
+        "avg": 0.3962,
+        "ratio": 0.217,
+        "rank": 0.507,
+        "avg_when_used": 1.83
       },
       "hBP05-080": {
-        "avg": 0.2667,
-        "ratio": 0.1333,
-        "rank": 0.331,
+        "avg": 0.2642,
+        "ratio": 0.1321,
+        "rank": 0.342,
         "avg_when_used": 2.0
       },
       "hBP06-052": {
-        "avg": 0.2571,
-        "ratio": 0.2571,
-        "rank": 0.512,
+        "avg": 0.2547,
+        "ratio": 0.2547,
+        "rank": 0.53,
         "avg_when_used": 1.0
       },
       "hBP02-084": {
-        "avg": 0.1238,
-        "ratio": 0.0667,
-        "rank": 0.0,
+        "avg": 0.1226,
+        "ratio": 0.066,
+        "rank": 0.013,
         "avg_when_used": 1.86
       },
       "hBP01-091": {
-        "avg": 0.1143,
-        "ratio": 0.1143,
-        "rank": 0.315,
+        "avg": 0.1132,
+        "ratio": 0.1132,
+        "rank": 0.338,
         "avg_when_used": 1.0
       },
       "hBP06-051": {
-        "avg": 0.0952,
-        "ratio": 0.0952,
-        "rank": 0.498,
+        "avg": 0.0943,
+        "ratio": 0.0943,
+        "rank": 0.528,
         "avg_when_used": 1.0
       },
       "hBP02-079": {
-        "avg": 0.0476,
-        "ratio": 0.0476,
-        "rank": 0.626,
+        "avg": 0.0472,
+        "ratio": 0.0472,
+        "rank": 0.665,
         "avg_when_used": 1.0
       },
       "hBP08-091": {
-        "avg": 0.0381,
-        "ratio": 0.0381,
-        "rank": 0.516,
+        "avg": 0.0377,
+        "ratio": 0.0377,
+        "rank": 0.553,
         "avg_when_used": 1.0
       },
       "hSD17-010": {
-        "avg": 0.0286,
-        "ratio": 0.0286,
-        "rank": 0.245,
+        "avg": 0.0283,
+        "ratio": 0.0283,
+        "rank": 0.275,
         "avg_when_used": 1.0
       },
       "hBP07-099": {
-        "avg": 0.0286,
-        "ratio": 0.019,
-        "rank": 0.255,
+        "avg": 0.0283,
+        "ratio": 0.0189,
+        "rank": 0.285,
         "avg_when_used": 1.5
       },
       "hBP03-077": {
-        "avg": 0.019,
-        "ratio": 0.0095,
-        "rank": 0.299,
+        "avg": 0.0189,
+        "ratio": 0.0094,
+        "rank": 0.331,
         "avg_when_used": 2.0
       },
       "hBP03-073": {
-        "avg": 0.0095,
-        "ratio": 0.0095,
-        "rank": 0.344,
+        "avg": 0.0094,
+        "ratio": 0.0094,
+        "rank": 0.378,
         "avg_when_used": 1.0
       },
       "hBP03-088": {
-        "avg": 0.0095,
-        "ratio": 0.0095,
-        "rank": 0.344,
+        "avg": 0.0094,
+        "ratio": 0.0094,
+        "rank": 0.378,
         "avg_when_used": 1.0
       }
     },
@@ -320,6 +320,18 @@
             "flag": "in"
           }
         ]
+      },
+      {
+        "event": "1828608",
+        "deck_id": "19HEN8",
+        "rank": 1,
+        "tourney_size": 4,
+        "participants": 20,
+        "player": "でん",
+        "friend_code": "OUDLY",
+        "venue": "カードショップ＠ほ～む。宮崎店",
+        "date": "2026-11-29",
+        "pref_code": 45
       },
       {
         "event": "1825187",
@@ -1992,324 +2004,324 @@
       "hBP07-100": {
         "avg": 4.0,
         "ratio": 1.0,
-        "rank": 0.368,
+        "rank": 0.418,
         "avg_when_used": 4.0
       },
       "hBP07-069": {
-        "avg": 3.9878,
+        "avg": 3.988,
         "ratio": 1.0,
-        "rank": 0.381,
+        "rank": 0.431,
         "avg_when_used": 3.99
       },
       "hBP07-064": {
-        "avg": 3.9756,
+        "avg": 3.9759,
         "ratio": 1.0,
-        "rank": 0.339,
+        "rank": 0.39,
         "avg_when_used": 3.98
       },
       "hBP07-067": {
-        "avg": 3.9634,
+        "avg": 3.9639,
         "ratio": 1.0,
-        "rank": 0.336,
+        "rank": 0.386,
         "avg_when_used": 3.96
       },
       "hBP07-063": {
-        "avg": 3.9146,
+        "avg": 3.9157,
         "ratio": 1.0,
-        "rank": 0.35,
-        "avg_when_used": 3.91
+        "rank": 0.399,
+        "avg_when_used": 3.92
       },
       "hBP07-066": {
-        "avg": 3.8659,
+        "avg": 3.8675,
         "ratio": 1.0,
-        "rank": 0.436,
+        "rank": 0.482,
         "avg_when_used": 3.87
       },
       "hBP01-104": {
-        "avg": 3.8049,
-        "ratio": 0.9878,
-        "rank": 0.368,
+        "avg": 3.8072,
+        "ratio": 0.988,
+        "rank": 0.415,
         "avg_when_used": 3.85
       },
       "hBP07-065": {
-        "avg": 2.7927,
-        "ratio": 0.9756,
-        "rank": 0.374,
+        "avg": 2.7952,
+        "ratio": 0.9759,
+        "rank": 0.421,
         "avg_when_used": 2.86
       },
       "hBP01-044": {
-        "avg": 2.5976,
+        "avg": 2.6024,
         "ratio": 1.0,
-        "rank": 0.43,
+        "rank": 0.471,
         "avg_when_used": 2.6
       },
       "hBP09-098": {
-        "avg": 1.8049,
-        "ratio": 0.6707,
+        "avg": 1.8193,
+        "ratio": 0.6747,
         "rank": 1.0,
-        "avg_when_used": 2.69
+        "avg_when_used": 2.7
       },
       "hSD14-010": {
-        "avg": 1.6707,
-        "ratio": 0.6341,
-        "rank": 0.125,
+        "avg": 1.6506,
+        "ratio": 0.6265,
+        "rank": 0.224,
         "avg_when_used": 2.63
       },
       "hBP05-080": {
-        "avg": 1.6098,
-        "ratio": 0.8293,
+        "avg": 1.6386,
+        "ratio": 0.8313,
         "rank": 0.0,
-        "avg_when_used": 1.94
+        "avg_when_used": 1.97
       },
       "hBP07-094": {
-        "avg": 1.4634,
-        "ratio": 0.9634,
-        "rank": 0.676,
-        "avg_when_used": 1.52
+        "avg": 1.4578,
+        "ratio": 0.9639,
+        "rank": 0.732,
+        "avg_when_used": 1.51
       },
       "hSD01-016": {
-        "avg": 1.3902,
-        "ratio": 0.561,
-        "rank": 0.35,
+        "avg": 1.3735,
+        "ratio": 0.5542,
+        "rank": 0.443,
         "avg_when_used": 2.48
       },
       "hBP06-090": {
-        "avg": 1.2927,
-        "ratio": 0.9634,
-        "rank": 0.205,
+        "avg": 1.2892,
+        "ratio": 0.9639,
+        "rank": 0.269,
         "avg_when_used": 1.34
       },
       "hBP01-108": {
-        "avg": 1.2317,
-        "ratio": 0.9146,
-        "rank": 0.092,
-        "avg_when_used": 1.35
+        "avg": 1.2289,
+        "ratio": 0.9157,
+        "rank": 0.156,
+        "avg_when_used": 1.34
       },
       "hBP01-124": {
-        "avg": 1.1341,
+        "avg": 1.1325,
         "ratio": 1.0,
-        "rank": 0.43,
+        "rank": 0.484,
         "avg_when_used": 1.13
       },
       "hSD01-009": {
-        "avg": 1.0854,
-        "ratio": 0.9268,
-        "rank": 0.253,
+        "avg": 1.0723,
+        "ratio": 0.9157,
+        "rank": 0.344,
         "avg_when_used": 1.17
       },
       "hBP05-074": {
         "avg": 1.0,
-        "ratio": 0.8537,
-        "rank": 0.301,
+        "ratio": 0.8554,
+        "rank": 0.353,
         "avg_when_used": 1.17
       },
       "hBP07-068": {
-        "avg": 0.8659,
-        "ratio": 0.8171,
-        "rank": 0.22,
+        "avg": 0.8675,
+        "ratio": 0.8193,
+        "rank": 0.268,
         "avg_when_used": 1.06
       },
       "hBP03-088": {
-        "avg": 0.5,
-        "ratio": 0.5,
-        "rank": 0.771,
+        "avg": 0.494,
+        "ratio": 0.494,
+        "rank": 0.842,
         "avg_when_used": 1.0
       },
       "hBP09-097": {
-        "avg": 0.3171,
-        "ratio": 0.3171,
-        "rank": 0.152,
+        "avg": 0.3133,
+        "ratio": 0.3133,
+        "rank": 0.23,
         "avg_when_used": 1.0
       },
       "hBP01-046": {
-        "avg": 0.3049,
-        "ratio": 0.2927,
-        "rank": 0.303,
+        "avg": 0.3012,
+        "ratio": 0.2892,
+        "rank": 0.377,
         "avg_when_used": 1.04
       },
       "hBP08-094": {
-        "avg": 0.1829,
-        "ratio": 0.1585,
-        "rank": 0.311,
-        "avg_when_used": 1.15
+        "avg": 0.1928,
+        "ratio": 0.1687,
+        "rank": 0.294,
+        "avg_when_used": 1.14
+      },
+      "hBP01-114": {
+        "avg": 0.1205,
+        "ratio": 0.1084,
+        "rank": 0.148,
+        "avg_when_used": 1.11
       },
       "hBP06-058": {
-        "avg": 0.122,
-        "ratio": 0.0488,
-        "rank": 0.613,
+        "avg": 0.1205,
+        "ratio": 0.0482,
+        "rank": 0.669,
         "avg_when_used": 2.5
       },
       "hBP02-079": {
-        "avg": 0.122,
-        "ratio": 0.122,
-        "rank": 0.1,
+        "avg": 0.1205,
+        "ratio": 0.1205,
+        "rank": 0.168,
         "avg_when_used": 1.0
       },
-      "hBP01-114": {
-        "avg": 0.1098,
-        "ratio": 0.0976,
-        "rank": 0.175,
-        "avg_when_used": 1.12
-      },
       "hBP02-054": {
-        "avg": 0.0976,
-        "ratio": 0.0488,
-        "rank": 0.658,
+        "avg": 0.0964,
+        "ratio": 0.0482,
+        "rank": 0.71,
         "avg_when_used": 2.0
       },
       "hBP02-084": {
-        "avg": 0.0854,
-        "ratio": 0.0366,
-        "rank": 0.114,
+        "avg": 0.0843,
+        "ratio": 0.0361,
+        "rank": 0.179,
         "avg_when_used": 2.33
       },
       "hBP01-048": {
-        "avg": 0.0732,
-        "ratio": 0.0732,
-        "rank": 0.573,
+        "avg": 0.0723,
+        "ratio": 0.0723,
+        "rank": 0.625,
         "avg_when_used": 1.0
       },
       "hBP05-079": {
-        "avg": 0.0732,
-        "ratio": 0.0732,
-        "rank": 0.64,
+        "avg": 0.0723,
+        "ratio": 0.0723,
+        "rank": 0.69,
         "avg_when_used": 1.0
       },
       "hBP01-050": {
-        "avg": 0.0732,
-        "ratio": 0.0244,
-        "rank": 0.26,
+        "avg": 0.0723,
+        "ratio": 0.0241,
+        "rank": 0.32,
         "avg_when_used": 3.0
       },
       "hBP09-036": {
-        "avg": 0.061,
-        "ratio": 0.0488,
-        "rank": 0.504,
+        "avg": 0.0602,
+        "ratio": 0.0482,
+        "rank": 0.557,
         "avg_when_used": 1.25
       },
-      "hBP09-091": {
-        "avg": 0.0488,
-        "ratio": 0.0488,
-        "rank": 0.62,
+      "hBP08-062": {
+        "avg": 0.0602,
+        "ratio": 0.0602,
+        "rank": 0.335,
         "avg_when_used": 1.0
       },
-      "hBP08-062": {
-        "avg": 0.0488,
-        "ratio": 0.0488,
-        "rank": 0.386,
+      "hBP09-091": {
+        "avg": 0.0482,
+        "ratio": 0.0482,
+        "rank": 0.669,
         "avg_when_used": 1.0
       },
       "hBP09-093": {
-        "avg": 0.0366,
-        "ratio": 0.0122,
-        "rank": 0.024,
+        "avg": 0.0361,
+        "ratio": 0.012,
+        "rank": 0.086,
         "avg_when_used": 3.0
       },
       "hBP05-082": {
-        "avg": 0.0244,
-        "ratio": 0.0244,
-        "rank": 0.549,
+        "avg": 0.0241,
+        "ratio": 0.0241,
+        "rank": 0.597,
         "avg_when_used": 1.0
       },
       "hSD17-010": {
-        "avg": 0.0244,
-        "ratio": 0.0122,
-        "rank": 0.524,
+        "avg": 0.0241,
+        "ratio": 0.012,
+        "rank": 0.573,
         "avg_when_used": 2.0
       },
       "hBP01-045": {
-        "avg": 0.0244,
-        "ratio": 0.0244,
-        "rank": 0.157,
+        "avg": 0.0241,
+        "ratio": 0.0241,
+        "rank": 0.215,
         "avg_when_used": 1.0
       },
       "hBP02-059": {
-        "avg": 0.0244,
-        "ratio": 0.0244,
-        "rank": 0.573,
+        "avg": 0.0241,
+        "ratio": 0.0241,
+        "rank": 0.621,
         "avg_when_used": 1.0
       },
       "hSD01-017": {
-        "avg": 0.0244,
-        "ratio": 0.0244,
-        "rank": 0.157,
+        "avg": 0.0241,
+        "ratio": 0.0241,
+        "rank": 0.215,
         "avg_when_used": 1.0
       },
       "hSD01-018": {
-        "avg": 0.0244,
-        "ratio": 0.0244,
-        "rank": 0.329,
+        "avg": 0.0241,
+        "ratio": 0.0241,
+        "rank": 0.382,
         "avg_when_used": 1.0
       },
       "hBP07-106": {
-        "avg": 0.0244,
-        "ratio": 0.0244,
-        "rank": 0.133,
+        "avg": 0.0241,
+        "ratio": 0.0241,
+        "rank": 0.192,
         "avg_when_used": 1.0
       },
       "hBP02-038": {
-        "avg": 0.0244,
-        "ratio": 0.0122,
-        "rank": 0.329,
+        "avg": 0.0241,
+        "ratio": 0.012,
+        "rank": 0.382,
         "avg_when_used": 2.0
       },
       "hSD09-007": {
-        "avg": 0.0122,
-        "ratio": 0.0122,
-        "rank": 0.649,
+        "avg": 0.012,
+        "ratio": 0.012,
+        "rank": 0.693,
         "avg_when_used": 1.0
       },
       "hBP09-071": {
-        "avg": 0.0122,
-        "ratio": 0.0122,
-        "rank": 0.248,
+        "avg": 0.012,
+        "ratio": 0.012,
+        "rank": 0.302,
         "avg_when_used": 1.0
       },
       "hBP06-086": {
-        "avg": 0.0122,
-        "ratio": 0.0122,
-        "rank": 0.573,
+        "avg": 0.012,
+        "ratio": 0.012,
+        "rank": 0.62,
         "avg_when_used": 1.0
       },
       "hBP04-104": {
-        "avg": 0.0122,
-        "ratio": 0.0122,
-        "rank": 0.273,
+        "avg": 0.012,
+        "ratio": 0.012,
+        "rank": 0.326,
         "avg_when_used": 1.0
       },
       "hBP02-035": {
-        "avg": 0.0122,
-        "ratio": 0.0122,
-        "rank": 0.348,
+        "avg": 0.012,
+        "ratio": 0.012,
+        "rank": 0.4,
         "avg_when_used": 1.0
       },
       "hBP08-091": {
-        "avg": 0.0122,
-        "ratio": 0.0122,
-        "rank": 0.348,
+        "avg": 0.012,
+        "ratio": 0.012,
+        "rank": 0.4,
         "avg_when_used": 1.0
       },
       "hSD01-013": {
-        "avg": 0.0122,
-        "ratio": 0.0122,
-        "rank": 0.348,
+        "avg": 0.012,
+        "ratio": 0.012,
+        "rank": 0.4,
         "avg_when_used": 1.0
       },
       "hBP07-099": {
-        "avg": 0.0122,
-        "ratio": 0.0122,
-        "rank": 0.222,
+        "avg": 0.012,
+        "ratio": 0.012,
+        "rank": 0.278,
         "avg_when_used": 1.0
       }
     },
     "cheer_cards": {
       "hY05-001": {
-        "avg": 19.9268,
+        "avg": 19.9277,
         "ratio": 1.0
       },
       "hY02-001": {
-        "avg": 0.0732,
-        "ratio": 0.0732
+        "avg": 0.0723,
+        "ratio": 0.0723
       }
     },
     "decks": [
@@ -2555,6 +2567,32 @@
         "variant_cards": [
           {
             "name": "hBP05-074",
+            "flag": "out"
+          }
+        ]
+      },
+      {
+        "event": "1828608",
+        "deck_id": "2C1GBA",
+        "rank": 6,
+        "tourney_size": 4,
+        "participants": 20,
+        "player": "塩昆布",
+        "friend_code": "KCGTC",
+        "venue": "カードショップ＠ほ～む。宮崎店",
+        "date": "2026-11-29",
+        "pref_code": 45,
+        "variant_cards": [
+          {
+            "name": "hBP08-062",
+            "flag": "in"
+          },
+          {
+            "name": "hBP01-114",
+            "flag": "in"
+          },
+          {
+            "name": "hSD01-009",
             "flag": "out"
           }
         ]
@@ -3864,157 +3902,157 @@
       "hBP01-090": {
         "avg": 4.0,
         "ratio": 1.0,
-        "rank": 0.42,
+        "rank": 0.457,
         "avg_when_used": 4.0
       },
       "hBP08-054": {
         "avg": 4.0,
         "ratio": 1.0,
-        "rank": 0.42,
+        "rank": 0.457,
         "avg_when_used": 4.0
       },
       "hBP09-059": {
         "avg": 4.0,
         "ratio": 1.0,
-        "rank": 0.42,
+        "rank": 0.457,
         "avg_when_used": 4.0
       },
       "hBP06-095": {
         "avg": 4.0,
         "ratio": 1.0,
-        "rank": 0.42,
+        "rank": 0.457,
         "avg_when_used": 4.0
       },
       "hBP09-060": {
-        "avg": 3.9706,
+        "avg": 3.9722,
         "ratio": 1.0,
-        "rank": 0.421,
+        "rank": 0.458,
         "avg_when_used": 3.97
       },
       "hBP01-088": {
-        "avg": 3.9118,
+        "avg": 3.9167,
         "ratio": 1.0,
-        "rank": 0.444,
-        "avg_when_used": 3.91
+        "rank": 0.486,
+        "avg_when_used": 3.92
       },
       "hBP01-104": {
-        "avg": 3.8235,
+        "avg": 3.8333,
         "ratio": 1.0,
-        "rank": 0.441,
-        "avg_when_used": 3.82
+        "rank": 0.483,
+        "avg_when_used": 3.83
       },
       "hBP06-049": {
-        "avg": 3.2353,
+        "avg": 3.25,
         "ratio": 1.0,
-        "rank": 0.412,
-        "avg_when_used": 3.24
+        "rank": 0.463,
+        "avg_when_used": 3.25
       },
       "hBP01-108": {
-        "avg": 2.9706,
+        "avg": 2.9722,
         "ratio": 1.0,
-        "rank": 0.332,
+        "rank": 0.352,
         "avg_when_used": 2.97
       },
       "hBP09-061": {
-        "avg": 2.4118,
+        "avg": 2.3889,
         "ratio": 1.0,
-        "rank": 0.459,
-        "avg_when_used": 2.41
+        "rank": 0.506,
+        "avg_when_used": 2.39
       },
       "hBP06-053": {
-        "avg": 2.2059,
+        "avg": 2.1944,
         "ratio": 1.0,
-        "rank": 0.373,
-        "avg_when_used": 2.21
+        "rank": 0.401,
+        "avg_when_used": 2.19
       },
       "hSD01-016": {
-        "avg": 2.0294,
-        "ratio": 0.6471,
-        "rank": 0.258,
-        "avg_when_used": 3.14
+        "avg": 2.1111,
+        "ratio": 0.6667,
+        "rank": 0.242,
+        "avg_when_used": 3.17
       },
       "hBP05-074": {
-        "avg": 2.0294,
+        "avg": 2.0278,
         "ratio": 1.0,
-        "rank": 0.45,
+        "rank": 0.493,
         "avg_when_used": 2.03
       },
       "hSD14-010": {
-        "avg": 1.6765,
-        "ratio": 0.6176,
-        "rank": 0.563,
+        "avg": 1.5833,
+        "ratio": 0.5833,
+        "rank": 0.641,
         "avg_when_used": 2.71
       },
       "hBP09-062": {
-        "avg": 1.2647,
-        "ratio": 0.9412,
-        "rank": 0.416,
-        "avg_when_used": 1.34
+        "avg": 1.2778,
+        "ratio": 0.9444,
+        "rank": 0.48,
+        "avg_when_used": 1.35
       },
       "hBP09-098": {
-        "avg": 1.0588,
-        "ratio": 0.3235,
-        "rank": 0.773,
+        "avg": 1.0,
+        "ratio": 0.3056,
+        "rank": 0.9,
         "avg_when_used": 3.27
       },
-      "hSD01-018": {
-        "avg": 0.6765,
-        "ratio": 0.4412,
-        "rank": 0.169,
-        "avg_when_used": 1.53
-      },
       "hBP07-099": {
-        "avg": 0.6471,
-        "ratio": 0.4412,
-        "rank": 0.457,
+        "avg": 0.6944,
+        "ratio": 0.4722,
+        "rank": 0.535,
         "avg_when_used": 1.47
       },
+      "hSD01-018": {
+        "avg": 0.6389,
+        "ratio": 0.4167,
+        "rank": 0.152,
+        "avg_when_used": 1.53
+      },
       "hBP05-080": {
-        "avg": 0.5294,
-        "ratio": 0.2059,
+        "avg": 0.5833,
+        "ratio": 0.2222,
         "rank": 1.0,
-        "avg_when_used": 2.57
+        "avg_when_used": 2.63
       },
       "hBP01-091": {
-        "avg": 0.4706,
-        "ratio": 0.4706,
-        "rank": 0.376,
+        "avg": 0.4722,
+        "ratio": 0.4722,
+        "rank": 0.449,
         "avg_when_used": 1.0
       },
       "hBP02-079": {
-        "avg": 0.4412,
-        "ratio": 0.3529,
-        "rank": 0.321,
-        "avg_when_used": 1.25
+        "avg": 0.4444,
+        "ratio": 0.3611,
+        "rank": 0.292,
+        "avg_when_used": 1.23
       },
       "hBP07-094": {
-        "avg": 0.4118,
-        "ratio": 0.2941,
+        "avg": 0.4167,
+        "ratio": 0.3056,
         "rank": 0.0,
-        "avg_when_used": 1.4
+        "avg_when_used": 1.36
       },
       "hSD01-017": {
-        "avg": 0.0882,
-        "ratio": 0.0588,
-        "rank": 0.307,
+        "avg": 0.0833,
+        "ratio": 0.0556,
+        "rank": 0.321,
         "avg_when_used": 1.5
       },
       "hBP03-088": {
-        "avg": 0.0588,
-        "ratio": 0.0588,
-        "rank": 0.451,
+        "avg": 0.0556,
+        "ratio": 0.0556,
+        "rank": 0.496,
         "avg_when_used": 1.0
       },
       "hBP08-091": {
-        "avg": 0.0588,
-        "ratio": 0.0588,
-        "rank": 0.307,
+        "avg": 0.0556,
+        "ratio": 0.0556,
+        "rank": 0.322,
         "avg_when_used": 1.0
       },
       "hBP06-052": {
-        "avg": 0.0294,
-        "ratio": 0.0294,
-        "rank": 0.362,
+        "avg": 0.0278,
+        "ratio": 0.0278,
+        "rank": 0.387,
         "avg_when_used": 1.0
       }
     },
@@ -4026,6 +4064,18 @@
     },
     "decks": [
       {
+        "event": "1828608",
+        "deck_id": "1AHKGU",
+        "rank": 2,
+        "tourney_size": 4,
+        "participants": 20,
+        "player": "ムーディア",
+        "friend_code": "PGRDQ",
+        "venue": "カードショップ＠ほ～む。宮崎店",
+        "date": "2026-11-29",
+        "pref_code": 45
+      },
+      {
         "event": "1826574",
         "deck_id": "UL380",
         "rank": 3,
@@ -4036,6 +4086,18 @@
         "venue": "カードショップ彩々鹿児島店",
         "date": "2026-11-29",
         "pref_code": 46
+      },
+      {
+        "event": "1828608",
+        "deck_id": "UL380",
+        "rank": 5,
+        "tourney_size": 4,
+        "participants": 20,
+        "player": "にっし→",
+        "friend_code": "OMXBF",
+        "venue": "カードショップ＠ほ～む。宮崎店",
+        "date": "2026-11-29",
+        "pref_code": 45
       },
       {
         "event": "1801133",
@@ -4492,16 +4554,16 @@
           {
             "name": "hBP02-079",
             "card_name": "爆発の魔法",
-            "ratio": 35
+            "ratio": 36
           }
         ],
         "drops": [
           {
             "y": "hSD01-018",
             "y_name": "サブパソコン",
-            "y_ratio": 44,
+            "y_ratio": 42,
             "co_occur_pct": 3,
-            "diff_pct": -55
+            "diff_pct": -53
           }
         ]
       },
@@ -4510,14 +4572,14 @@
           {
             "name": "hBP09-098",
             "card_name": "スイカバブル",
-            "ratio": 32
+            "ratio": 31
           }
         ],
         "drops": [
           {
             "y": "hBP02-079",
             "y_name": "爆発の魔法",
-            "y_ratio": 35,
+            "y_ratio": 36,
             "co_occur_pct": 0,
             "diff_pct": -52
           }
@@ -7010,189 +7072,189 @@
     "member": "角巻わため",
     "cards": {
       "hBP07-009": {
-        "avg": 3.8667,
-        "ratio": 0.9667,
-        "rank": 0.387,
+        "avg": 3.871,
+        "ratio": 0.9677,
+        "rank": 0.381,
         "avg_when_used": 4.0
       },
       "hBP07-008": {
-        "avg": 3.7,
+        "avg": 3.7097,
         "ratio": 1.0,
-        "rank": 0.504,
-        "avg_when_used": 3.7
+        "rank": 0.496,
+        "avg_when_used": 3.71
       },
       "hBP07-014": {
-        "avg": 3.6667,
+        "avg": 3.6774,
         "ratio": 1.0,
-        "rank": 0.507,
-        "avg_when_used": 3.67
+        "rank": 0.499,
+        "avg_when_used": 3.68
       },
       "hBP01-104": {
-        "avg": 3.4333,
-        "ratio": 0.9667,
-        "rank": 0.426,
-        "avg_when_used": 3.55
+        "avg": 3.4516,
+        "ratio": 0.9677,
+        "rank": 0.418,
+        "avg_when_used": 3.57
       },
       "hBP07-011": {
-        "avg": 3.1667,
+        "avg": 3.1613,
         "ratio": 1.0,
-        "rank": 0.406,
-        "avg_when_used": 3.17
+        "rank": 0.401,
+        "avg_when_used": 3.16
       },
       "hBP07-102": {
-        "avg": 3.0333,
-        "ratio": 0.9667,
-        "rank": 0.668,
-        "avg_when_used": 3.14
+        "avg": 3.0323,
+        "ratio": 0.9677,
+        "rank": 0.659,
+        "avg_when_used": 3.13
       },
       "hBP09-022": {
         "avg": 3.0,
         "ratio": 1.0,
-        "rank": 0.403,
+        "rank": 0.397,
         "avg_when_used": 3.0
       },
       "hBP06-083": {
         "avg": 3.0,
         "ratio": 1.0,
-        "rank": 0.495,
+        "rank": 0.488,
         "avg_when_used": 3.0
       },
       "hBP07-010": {
-        "avg": 2.8333,
+        "avg": 2.8387,
         "ratio": 1.0,
-        "rank": 0.421,
-        "avg_when_used": 2.83
+        "rank": 0.414,
+        "avg_when_used": 2.84
       },
       "hSD08-007": {
-        "avg": 2.7333,
+        "avg": 2.7419,
         "ratio": 1.0,
-        "rank": 0.617,
-        "avg_when_used": 2.73
+        "rank": 0.607,
+        "avg_when_used": 2.74
       },
       "hBP07-012": {
-        "avg": 2.5,
+        "avg": 2.4839,
         "ratio": 1.0,
-        "rank": 0.504,
-        "avg_when_used": 2.5
-      },
-      "hBP03-067": {
-        "avg": 2.0,
-        "ratio": 0.9,
-        "rank": 0.399,
-        "avg_when_used": 2.22
+        "rank": 0.499,
+        "avg_when_used": 2.48
       },
       "hSD14-010": {
-        "avg": 2.0,
-        "ratio": 0.7,
-        "rank": 0.331,
-        "avg_when_used": 2.86
+        "avg": 2.0645,
+        "ratio": 0.7097,
+        "rank": 0.319,
+        "avg_when_used": 2.91
+      },
+      "hBP03-067": {
+        "avg": 1.9677,
+        "ratio": 0.9032,
+        "rank": 0.398,
+        "avg_when_used": 2.18
       },
       "hBP01-108": {
-        "avg": 1.9333,
-        "ratio": 0.9667,
-        "rank": 0.488,
-        "avg_when_used": 2.0
+        "avg": 1.9677,
+        "ratio": 0.9677,
+        "rank": 0.475,
+        "avg_when_used": 2.03
       },
       "hSD01-016": {
-        "avg": 1.9333,
-        "ratio": 0.6333,
-        "rank": 0.895,
+        "avg": 1.871,
+        "ratio": 0.6129,
+        "rank": 0.903,
         "avg_when_used": 3.05
       },
       "hBP05-080": {
-        "avg": 1.8333,
-        "ratio": 0.8,
-        "rank": 0.589,
-        "avg_when_used": 2.29
+        "avg": 1.8387,
+        "ratio": 0.8065,
+        "rank": 0.579,
+        "avg_when_used": 2.28
       },
       "hBP07-094": {
-        "avg": 1.0,
-        "ratio": 0.8,
-        "rank": 0.301,
-        "avg_when_used": 1.25
+        "avg": 1.0323,
+        "ratio": 0.8065,
+        "rank": 0.292,
+        "avg_when_used": 1.28
       },
       "hBP02-084": {
-        "avg": 0.9,
-        "ratio": 0.4333,
+        "avg": 0.871,
+        "ratio": 0.4194,
         "rank": 0.0,
         "avg_when_used": 2.08
       },
       "hBP05-074": {
-        "avg": 0.8333,
-        "ratio": 0.6333,
-        "rank": 0.265,
+        "avg": 0.8065,
+        "ratio": 0.6129,
+        "rank": 0.266,
         "avg_when_used": 1.32
       },
+      "hBP06-090": {
+        "avg": 0.6774,
+        "ratio": 0.4839,
+        "rank": 0.469,
+        "avg_when_used": 1.4
+      },
       "hBP03-070": {
-        "avg": 0.6333,
-        "ratio": 0.6333,
+        "avg": 0.6129,
+        "ratio": 0.6129,
         "rank": 1.0,
         "avg_when_used": 1.0
       },
-      "hBP06-090": {
-        "avg": 0.6333,
-        "ratio": 0.4667,
-        "rank": 0.49,
-        "avg_when_used": 1.36
-      },
       "hBP09-098": {
-        "avg": 0.5333,
-        "ratio": 0.2333,
+        "avg": 0.5161,
+        "ratio": 0.2258,
         "rank": 0.06,
         "avg_when_used": 2.29
       },
       "hSD01-017": {
-        "avg": 0.2667,
-        "ratio": 0.2,
-        "rank": 0.352,
+        "avg": 0.2581,
+        "ratio": 0.1935,
+        "rank": 0.35,
         "avg_when_used": 1.33
       },
       "hBP05-079": {
-        "avg": 0.1333,
-        "ratio": 0.1,
-        "rank": 0.748,
+        "avg": 0.129,
+        "ratio": 0.0968,
+        "rank": 0.741,
         "avg_when_used": 1.33
       },
       "hSD01-018": {
-        "avg": 0.1,
-        "ratio": 0.1,
-        "rank": 0.416,
+        "avg": 0.0968,
+        "ratio": 0.0968,
+        "rank": 0.411,
         "avg_when_used": 1.0
       },
       "hBP07-092": {
-        "avg": 0.0667,
-        "ratio": 0.0667,
-        "rank": 0.712,
+        "avg": 0.0645,
+        "ratio": 0.0645,
+        "rank": 0.703,
         "avg_when_used": 1.0
       },
       "hBP07-099": {
-        "avg": 0.0667,
-        "ratio": 0.0333,
-        "rank": 0.245,
+        "avg": 0.0645,
+        "ratio": 0.0323,
+        "rank": 0.242,
         "avg_when_used": 2.0
       },
       "hBP03-088": {
-        "avg": 0.0667,
-        "ratio": 0.0667,
-        "rank": 0.214,
+        "avg": 0.0645,
+        "ratio": 0.0645,
+        "rank": 0.211,
         "avg_when_used": 1.0
       },
       "hBP09-097": {
-        "avg": 0.0667,
-        "ratio": 0.0333,
-        "rank": 0.182,
+        "avg": 0.0645,
+        "ratio": 0.0323,
+        "rank": 0.18,
         "avg_when_used": 2.0
       },
       "hBP05-084": {
-        "avg": 0.0333,
-        "ratio": 0.0333,
-        "rank": 0.448,
+        "avg": 0.0323,
+        "ratio": 0.0323,
+        "rank": 0.443,
         "avg_when_used": 1.0
       },
       "hBP08-094": {
-        "avg": 0.0333,
-        "ratio": 0.0333,
-        "rank": 0.319,
+        "avg": 0.0323,
+        "ratio": 0.0323,
+        "rank": 0.315,
         "avg_when_used": 1.0
       }
     },
@@ -7220,6 +7282,18 @@
             "flag": "in"
           }
         ]
+      },
+      {
+        "event": "1828608",
+        "deck_id": "1W7LPE",
+        "rank": 3,
+        "tourney_size": 4,
+        "participants": 20,
+        "player": "もやしやし",
+        "friend_code": "UWVJT",
+        "venue": "カードショップ＠ほ～む。宮崎店",
+        "date": "2026-11-29",
+        "pref_code": 45
       },
       {
         "event": "1823541",
@@ -9431,16 +9505,16 @@
         "rank": 0.401,
         "avg_when_used": 1.14
       },
-      "hSD01-017": {
-        "avg": 0.2778,
-        "ratio": 0.1667,
-        "rank": 0.312,
-        "avg_when_used": 1.67
-      },
       "hBP05-081": {
         "avg": 0.2778,
         "ratio": 0.1667,
         "rank": 0.364,
+        "avg_when_used": 1.67
+      },
+      "hSD01-017": {
+        "avg": 0.2778,
+        "ratio": 0.1667,
+        "rank": 0.312,
         "avg_when_used": 1.67
       },
       "hBP03-088": {
@@ -9540,6 +9614,18 @@
     },
     "decks": [
       {
+        "event": "1816875",
+        "deck_id": "1WB89J",
+        "rank": 3,
+        "tourney_size": 5,
+        "participants": 47,
+        "player": "38号",
+        "friend_code": "SYRRM",
+        "venue": "ホビーステーション 津田沼店",
+        "date": "2026-11-29",
+        "pref_code": 12
+      },
+      {
         "event": "1832949",
         "deck_id": "274U3N",
         "rank": 3,
@@ -9564,18 +9650,6 @@
             "flag": "out"
           }
         ]
-      },
-      {
-        "event": "1816875",
-        "deck_id": "1WB89J",
-        "rank": 3,
-        "tourney_size": 5,
-        "participants": 47,
-        "player": "38号",
-        "friend_code": "SYRRM",
-        "venue": "ホビーステーション 津田沼店",
-        "date": "2026-11-29",
-        "pref_code": 12
       },
       {
         "event": "1829549",
@@ -10441,145 +10515,145 @@
       "hBP07-050": {
         "avg": 4.0,
         "ratio": 1.0,
-        "rank": 0.507,
+        "rank": 0.437,
         "avg_when_used": 4.0
       },
       "hBP07-053": {
         "avg": 4.0,
         "ratio": 1.0,
-        "rank": 0.507,
+        "rank": 0.437,
         "avg_when_used": 4.0
       },
       "hBP07-056": {
         "avg": 4.0,
         "ratio": 1.0,
-        "rank": 0.507,
+        "rank": 0.437,
         "avg_when_used": 4.0
       },
       "hBP07-097": {
         "avg": 4.0,
         "ratio": 1.0,
-        "rank": 0.507,
+        "rank": 0.437,
         "avg_when_used": 4.0
       },
       "hBP01-094": {
-        "avg": 3.9,
+        "avg": 3.9091,
         "ratio": 1.0,
-        "rank": 0.553,
-        "avg_when_used": 3.9
+        "rank": 0.476,
+        "avg_when_used": 3.91
       },
       "hBP01-092": {
-        "avg": 3.8,
+        "avg": 3.8182,
         "ratio": 1.0,
-        "rank": 0.507,
-        "avg_when_used": 3.8
+        "rank": 0.429,
+        "avg_when_used": 3.82
       },
       "hBP07-051": {
-        "avg": 3.8,
+        "avg": 3.7273,
         "ratio": 1.0,
-        "rank": 0.484,
-        "avg_when_used": 3.8
+        "rank": 0.447,
+        "avg_when_used": 3.73
       },
       "hBP01-104": {
-        "avg": 3.6,
+        "avg": 3.6364,
         "ratio": 1.0,
-        "rank": 0.483,
-        "avg_when_used": 3.6
+        "rank": 0.398,
+        "avg_when_used": 3.64
       },
       "hBP07-055": {
         "avg": 3.0,
         "ratio": 1.0,
-        "rank": 0.507,
+        "rank": 0.437,
         "avg_when_used": 3.0
       },
       "hSD01-018": {
-        "avg": 2.9,
+        "avg": 2.9091,
         "ratio": 1.0,
-        "rank": 0.694,
-        "avg_when_used": 2.9
+        "rank": 0.606,
+        "avg_when_used": 2.91
       },
       "hSD01-017": {
-        "avg": 2.8,
-        "ratio": 0.9,
-        "rank": 0.758,
-        "avg_when_used": 3.11
+        "avg": 2.8182,
+        "ratio": 0.9091,
+        "rank": 0.659,
+        "avg_when_used": 3.1
       },
       "hBP07-094": {
-        "avg": 2.2,
+        "avg": 2.1818,
         "ratio": 1.0,
-        "rank": 0.367,
-        "avg_when_used": 2.2
+        "rank": 0.318,
+        "avg_when_used": 2.18
       },
       "hBP05-074": {
-        "avg": 2.1,
+        "avg": 2.1818,
         "ratio": 1.0,
-        "rank": 0.218,
-        "avg_when_used": 2.1
+        "rank": 0.122,
+        "avg_when_used": 2.18
       },
       "hBP01-095": {
-        "avg": 1.7,
+        "avg": 1.7273,
         "ratio": 1.0,
-        "rank": 0.3,
-        "avg_when_used": 1.7
+        "rank": 0.226,
+        "avg_when_used": 1.73
       },
       "hBP09-063": {
         "avg": 1.0,
-        "ratio": 0.7,
-        "rank": 0.618,
-        "avg_when_used": 1.43
+        "ratio": 0.7273,
+        "rank": 0.54,
+        "avg_when_used": 1.38
       },
       "hBP07-054": {
-        "avg": 0.9,
-        "ratio": 0.9,
-        "rank": 0.624,
+        "avg": 0.9091,
+        "ratio": 0.9091,
+        "rank": 0.535,
+        "avg_when_used": 1.0
+      },
+      "hBP03-088": {
+        "avg": 0.7273,
+        "ratio": 0.7273,
+        "rank": 0.494,
         "avg_when_used": 1.0
       },
       "hBP01-108": {
-        "avg": 0.8,
-        "ratio": 0.7,
+        "avg": 0.7273,
+        "ratio": 0.6364,
         "rank": 1.0,
         "avg_when_used": 1.14
       },
-      "hBP03-088": {
-        "avg": 0.7,
-        "ratio": 0.7,
-        "rank": 0.605,
-        "avg_when_used": 1.0
-      },
       "hBP05-080": {
-        "avg": 0.3,
-        "ratio": 0.1,
+        "avg": 0.2727,
+        "ratio": 0.0909,
         "rank": 0.0,
         "avg_when_used": 3.0
       },
       "hSD17-010": {
-        "avg": 0.1,
-        "ratio": 0.1,
-        "rank": 0.756,
+        "avg": 0.0909,
+        "ratio": 0.0909,
+        "rank": 0.686,
         "avg_when_used": 1.0
       },
       "hBP01-030": {
-        "avg": 0.1,
-        "ratio": 0.1,
-        "rank": 0.309,
+        "avg": 0.0909,
+        "ratio": 0.0909,
+        "rank": 0.268,
         "avg_when_used": 1.0
       },
       "hBP08-009": {
-        "avg": 0.1,
-        "ratio": 0.1,
-        "rank": 0.309,
+        "avg": 0.0909,
+        "ratio": 0.0909,
+        "rank": 0.268,
         "avg_when_used": 1.0
       },
       "hBP06-090": {
-        "avg": 0.1,
-        "ratio": 0.1,
-        "rank": 0.309,
+        "avg": 0.0909,
+        "ratio": 0.0909,
+        "rank": 0.268,
         "avg_when_used": 1.0
       },
       "hBP07-107": {
-        "avg": 0.1,
-        "ratio": 0.1,
-        "rank": 0.309,
+        "avg": 0.0909,
+        "ratio": 0.0909,
+        "rank": 0.268,
         "avg_when_used": 1.0
       }
     },
@@ -10590,6 +10664,18 @@
       }
     },
     "decks": [
+      {
+        "event": "1828608",
+        "deck_id": "13FDC0",
+        "rank": 8,
+        "tourney_size": 4,
+        "participants": 20,
+        "player": "鮎",
+        "friend_code": "RNOKN",
+        "venue": "カードショップ＠ほ～む。宮崎店",
+        "date": "2026-11-29",
+        "pref_code": 45
+      },
       {
         "event": "1801133",
         "deck_id": "1C48ZS",
@@ -11451,198 +11537,204 @@
       "hBP09-052": {
         "avg": 4.0,
         "ratio": 1.0,
-        "rank": 0.378,
+        "rank": 0.348,
         "avg_when_used": 4.0
       },
       "hBP09-054": {
         "avg": 4.0,
         "ratio": 1.0,
-        "rank": 0.378,
+        "rank": 0.348,
         "avg_when_used": 4.0
       },
       "hBP09-055": {
         "avg": 4.0,
         "ratio": 1.0,
-        "rank": 0.378,
+        "rank": 0.348,
         "avg_when_used": 4.0
       },
       "hBP09-057": {
         "avg": 4.0,
         "ratio": 1.0,
-        "rank": 0.378,
+        "rank": 0.348,
         "avg_when_used": 4.0
       },
       "hBP09-051": {
-        "avg": 3.8571,
+        "avg": 3.875,
         "ratio": 1.0,
-        "rank": 0.382,
-        "avg_when_used": 3.86
+        "rank": 0.35,
+        "avg_when_used": 3.88
       },
       "hBP09-108": {
-        "avg": 3.8571,
+        "avg": 3.875,
         "ratio": 1.0,
-        "rank": 0.32,
-        "avg_when_used": 3.86
-      },
-      "hBP03-051": {
-        "avg": 3.2857,
-        "ratio": 1.0,
-        "rank": 0.368,
-        "avg_when_used": 3.29
+        "rank": 0.294,
+        "avg_when_used": 3.88
       },
       "hBP01-104": {
-        "avg": 3.2857,
+        "avg": 3.375,
         "ratio": 1.0,
-        "rank": 0.332,
-        "avg_when_used": 3.29
+        "rank": 0.293,
+        "avg_when_used": 3.38
       },
-      "hBP05-074": {
-        "avg": 2.0,
+      "hBP03-051": {
+        "avg": 3.25,
         "ratio": 1.0,
-        "rank": 0.404,
-        "avg_when_used": 2.0
-      },
-      "hBP03-054": {
-        "avg": 1.8571,
-        "ratio": 0.7143,
-        "rank": 0.294,
-        "avg_when_used": 2.6
+        "rank": 0.346,
+        "avg_when_used": 3.25
       },
       "hBP09-098": {
-        "avg": 1.8571,
-        "ratio": 0.7143,
-        "rank": 0.542,
-        "avg_when_used": 2.6
+        "avg": 2.0,
+        "ratio": 0.75,
+        "rank": 0.449,
+        "avg_when_used": 2.67
+      },
+      "hBP05-074": {
+        "avg": 1.875,
+        "ratio": 1.0,
+        "rank": 0.407,
+        "avg_when_used": 1.88
+      },
+      "hBP03-054": {
+        "avg": 1.75,
+        "ratio": 0.75,
+        "rank": 0.302,
+        "avg_when_used": 2.33
       },
       "hBP09-056": {
-        "avg": 1.5714,
-        "ratio": 0.8571,
-        "rank": 0.189,
-        "avg_when_used": 1.83
+        "avg": 1.625,
+        "ratio": 0.875,
+        "rank": 0.168,
+        "avg_when_used": 1.86
       },
       "hBP05-062": {
-        "avg": 1.5714,
-        "ratio": 0.8571,
-        "rank": 0.404,
-        "avg_when_used": 1.83
+        "avg": 1.625,
+        "ratio": 0.875,
+        "rank": 0.355,
+        "avg_when_used": 1.86
       },
       "hBP05-080": {
-        "avg": 1.5714,
-        "ratio": 0.7143,
-        "rank": 0.281,
-        "avg_when_used": 2.2
+        "avg": 1.625,
+        "ratio": 0.75,
+        "rank": 0.248,
+        "avg_when_used": 2.17
       },
       "hSD01-016": {
-        "avg": 1.4286,
-        "ratio": 0.5714,
+        "avg": 1.5,
+        "ratio": 0.625,
         "rank": 0.0,
-        "avg_when_used": 2.5
-      },
-      "hBP09-053": {
-        "avg": 1.2857,
-        "ratio": 0.7143,
-        "rank": 0.335,
-        "avg_when_used": 1.8
+        "avg_when_used": 2.4
       },
       "hBP09-101": {
-        "avg": 1.2857,
-        "ratio": 0.7143,
-        "rank": 0.463,
-        "avg_when_used": 1.8
+        "avg": 1.375,
+        "ratio": 0.75,
+        "rank": 0.391,
+        "avg_when_used": 1.83
+      },
+      "hBP09-053": {
+        "avg": 1.25,
+        "ratio": 0.75,
+        "rank": 0.322,
+        "avg_when_used": 1.67
+      },
+      "hBP07-094": {
+        "avg": 0.875,
+        "ratio": 0.625,
+        "rank": 0.235,
+        "avg_when_used": 1.4
       },
       "hSD14-010": {
-        "avg": 1.0,
-        "ratio": 0.2857,
+        "avg": 0.875,
+        "ratio": 0.25,
         "rank": 1.0,
         "avg_when_used": 3.5
       },
       "hSD01-017": {
-        "avg": 0.8571,
-        "ratio": 0.4286,
-        "rank": 0.2,
+        "avg": 0.75,
+        "ratio": 0.375,
+        "rank": 0.229,
         "avg_when_used": 2.0
       },
-      "hBP07-094": {
-        "avg": 0.7143,
-        "ratio": 0.5714,
-        "rank": 0.325,
-        "avg_when_used": 1.25
-      },
       "hBP01-108": {
-        "avg": 0.4286,
-        "ratio": 0.2857,
-        "rank": 0.268,
+        "avg": 0.375,
+        "ratio": 0.25,
+        "rank": 0.279,
         "avg_when_used": 1.5
       },
       "hBP06-090": {
-        "avg": 0.4286,
-        "ratio": 0.2857,
-        "rank": 0.208,
+        "avg": 0.375,
+        "ratio": 0.25,
+        "rank": 0.223,
         "avg_when_used": 1.5
       },
       "hBP03-056": {
-        "avg": 0.2857,
-        "ratio": 0.2857,
-        "rank": 0.272,
+        "avg": 0.25,
+        "ratio": 0.25,
+        "rank": 0.275,
         "avg_when_used": 1.0
       },
       "hBP06-094": {
-        "avg": 0.2857,
-        "ratio": 0.2857,
-        "rank": 0.272,
+        "avg": 0.25,
+        "ratio": 0.25,
+        "rank": 0.275,
         "avg_when_used": 1.0
       },
       "hBP07-099": {
-        "avg": 0.2857,
-        "ratio": 0.2857,
-        "rank": 0.272,
+        "avg": 0.25,
+        "ratio": 0.25,
+        "rank": 0.275,
         "avg_when_used": 1.0
       },
       "hBP02-067": {
-        "avg": 0.2857,
-        "ratio": 0.1429,
-        "rank": 0.876,
+        "avg": 0.25,
+        "ratio": 0.125,
+        "rank": 0.838,
         "avg_when_used": 2.0
       },
+      "hBP02-084": {
+        "avg": 0.125,
+        "ratio": 0.125,
+        "rank": 0.248,
+        "avg_when_used": 1.0
+      },
       "hBP07-095": {
-        "avg": 0.1429,
-        "ratio": 0.1429,
-        "rank": 0.459,
+        "avg": 0.125,
+        "ratio": 0.125,
+        "rank": 0.437,
         "avg_when_used": 1.0
       },
       "hBP09-093": {
-        "avg": 0.1429,
-        "ratio": 0.1429,
-        "rank": 0.459,
+        "avg": 0.125,
+        "ratio": 0.125,
+        "rank": 0.437,
         "avg_when_used": 1.0
       },
       "hBP02-065": {
-        "avg": 0.1429,
-        "ratio": 0.1429,
-        "rank": 0.665,
+        "avg": 0.125,
+        "ratio": 0.125,
+        "rank": 0.627,
         "avg_when_used": 1.0
       },
       "hBP09-076": {
-        "avg": 0.1429,
-        "ratio": 0.1429,
-        "rank": 0.665,
+        "avg": 0.125,
+        "ratio": 0.125,
+        "rank": 0.627,
         "avg_when_used": 1.0
       },
       "hBP04-089": {
-        "avg": 0.1429,
-        "ratio": 0.1429,
-        "rank": 0.665,
+        "avg": 0.125,
+        "ratio": 0.125,
+        "rank": 0.627,
         "avg_when_used": 1.0
       }
     },
     "cheer_cards": {
       "hY04-001": {
-        "avg": 17.5714,
+        "avg": 17.875,
         "ratio": 1.0
       },
       "hY05-001": {
-        "avg": 2.4286,
-        "ratio": 0.5714
+        "avg": 2.125,
+        "ratio": 0.5
       }
     },
     "decks": [
@@ -11691,6 +11783,24 @@
           {
             "name": "hBP05-080",
             "flag": "out"
+          }
+        ]
+      },
+      {
+        "event": "1828608",
+        "deck_id": "BX41W",
+        "rank": 7,
+        "tourney_size": 4,
+        "participants": 20,
+        "player": "ショウ",
+        "friend_code": "NWDOQ",
+        "venue": "カードショップ＠ほ～む。宮崎店",
+        "date": "2026-11-29",
+        "pref_code": 45,
+        "variant_cards": [
+          {
+            "name": "hBP02-084",
+            "flag": "in"
           }
         ]
       },
@@ -12738,6 +12848,294 @@
     "prev_id": "2c97e2",
     "prev_period": "2026-11-01~2026-11-14"
   },
+  "51aac2": {
+    "name": "FUWAMOCO",
+    "class": "赤",
+    "oshi_id": "hBP08-003",
+    "member": "FUWAMOCO",
+    "cards": {
+      "hBP08-092": {
+        "avg": 4.0,
+        "ratio": 1.0,
+        "rank": 0.492,
+        "avg_when_used": 4.0
+      },
+      "hBP03-050": {
+        "avg": 3.75,
+        "ratio": 1.0,
+        "rank": 0.562,
+        "avg_when_used": 3.75
+      },
+      "hBP08-039": {
+        "avg": 3.75,
+        "ratio": 1.0,
+        "rank": 0.562,
+        "avg_when_used": 3.75
+      },
+      "hBP01-104": {
+        "avg": 3.75,
+        "ratio": 1.0,
+        "rank": 0.522,
+        "avg_when_used": 3.75
+      },
+      "hBP08-037": {
+        "avg": 3.25,
+        "ratio": 1.0,
+        "rank": 0.458,
+        "avg_when_used": 3.25
+      },
+      "hSD12-013": {
+        "avg": 3.25,
+        "ratio": 1.0,
+        "rank": 0.684,
+        "avg_when_used": 3.25
+      },
+      "hBP08-059": {
+        "avg": 2.5,
+        "ratio": 1.0,
+        "rank": 0.631,
+        "avg_when_used": 2.5
+      },
+      "hBP08-034": {
+        "avg": 2.25,
+        "ratio": 1.0,
+        "rank": 0.146,
+        "avg_when_used": 2.25
+      },
+      "hSD12-014": {
+        "avg": 2.0,
+        "ratio": 1.0,
+        "rank": 0.492,
+        "avg_when_used": 2.0
+      },
+      "hBP06-090": {
+        "avg": 2.0,
+        "ratio": 1.0,
+        "rank": 0.165,
+        "avg_when_used": 2.0
+      },
+      "hBP03-037": {
+        "avg": 1.5,
+        "ratio": 1.0,
+        "rank": 0.293,
+        "avg_when_used": 1.5
+      },
+      "hBP07-094": {
+        "avg": 1.5,
+        "ratio": 1.0,
+        "rank": 0.691,
+        "avg_when_used": 1.5
+      },
+      "hBP05-074": {
+        "avg": 1.5,
+        "ratio": 1.0,
+        "rank": 0.293,
+        "avg_when_used": 1.5
+      },
+      "hSD01-018": {
+        "avg": 1.5,
+        "ratio": 0.75,
+        "rank": 0.611,
+        "avg_when_used": 2.0
+      },
+      "hBP08-055": {
+        "avg": 1.25,
+        "ratio": 1.0,
+        "rank": 0.336,
+        "avg_when_used": 1.25
+      },
+      "hBP08-057": {
+        "avg": 1.25,
+        "ratio": 1.0,
+        "rank": 0.336,
+        "avg_when_used": 1.25
+      },
+      "hBP03-038": {
+        "avg": 1.0,
+        "ratio": 1.0,
+        "rank": 0.492,
+        "avg_when_used": 1.0
+      },
+      "hBP08-035": {
+        "avg": 1.0,
+        "ratio": 0.5,
+        "rank": 1.0,
+        "avg_when_used": 2.0
+      },
+      "hBP03-040": {
+        "avg": 1.0,
+        "ratio": 1.0,
+        "rank": 0.492,
+        "avg_when_used": 1.0
+      },
+      "hBP01-108": {
+        "avg": 1.0,
+        "ratio": 1.0,
+        "rank": 0.492,
+        "avg_when_used": 1.0
+      },
+      "hBP09-098": {
+        "avg": 1.0,
+        "ratio": 0.5,
+        "rank": 1.0,
+        "avg_when_used": 2.0
+      },
+      "hSD01-017": {
+        "avg": 1.0,
+        "ratio": 0.75,
+        "rank": 0.39,
+        "avg_when_used": 1.33
+      },
+      "hSD12-015": {
+        "avg": 1.0,
+        "ratio": 0.75,
+        "rank": 0.593,
+        "avg_when_used": 1.33
+      },
+      "hBP03-042": {
+        "avg": 0.75,
+        "ratio": 0.75,
+        "rank": 0.698,
+        "avg_when_used": 1.0
+      },
+      "hBP08-056": {
+        "avg": 0.75,
+        "ratio": 0.75,
+        "rank": 0.58,
+        "avg_when_used": 1.0
+      },
+      "hSD14-010": {
+        "avg": 0.75,
+        "ratio": 0.25,
+        "rank": 0.226,
+        "avg_when_used": 3.0
+      },
+      "hEB01-028": {
+        "avg": 0.5,
+        "ratio": 0.5,
+        "rank": 0.843,
+        "avg_when_used": 1.0
+      },
+      "hSD01-016": {
+        "avg": 0.5,
+        "ratio": 0.25,
+        "rank": 0.0,
+        "avg_when_used": 2.0
+      },
+      "hBP03-039": {
+        "avg": 0.25,
+        "ratio": 0.25,
+        "rank": 0.188,
+        "avg_when_used": 1.0
+      },
+      "hBP06-094": {
+        "avg": 0.25,
+        "ratio": 0.25,
+        "rank": 0.188,
+        "avg_when_used": 1.0
+      },
+      "hBP01-114": {
+        "avg": 0.25,
+        "ratio": 0.25,
+        "rank": 0.362,
+        "avg_when_used": 1.0
+      }
+    },
+    "cheer_cards": {
+      "hY03-001": {
+        "avg": 20.0,
+        "ratio": 1.0
+      }
+    },
+    "decks": [
+      {
+        "event": "1828608",
+        "deck_id": "1QVK8C",
+        "rank": 4,
+        "tourney_size": 4,
+        "participants": 20,
+        "player": "森山",
+        "friend_code": "TWORU",
+        "venue": "カードショップ＠ほ～む。宮崎店",
+        "date": "2026-11-29",
+        "pref_code": 45
+      },
+      {
+        "event": "1808691",
+        "deck_id": "1QVK8C",
+        "rank": 8,
+        "tourney_size": 4,
+        "participants": 27,
+        "player": "森山",
+        "friend_code": "TWORU",
+        "venue": "CARD SHOP ラリアット！",
+        "date": "2026-11-23",
+        "pref_code": 45
+      },
+      {
+        "event": "1799682",
+        "deck_id": "1R997N",
+        "rank": 8,
+        "tourney_size": 5,
+        "participants": 44,
+        "player": "ノビ",
+        "friend_code": "MYTXC",
+        "venue": "オレタン福岡天神店",
+        "date": "2026-11-21",
+        "pref_code": 40,
+        "variant_cards": [
+          {
+            "name": "hBP03-039",
+            "flag": "in"
+          },
+          {
+            "name": "hBP06-094",
+            "flag": "in"
+          },
+          {
+            "name": "hBP03-042",
+            "flag": "out"
+          },
+          {
+            "name": "hSD12-015",
+            "flag": "out"
+          }
+        ]
+      },
+      {
+        "event": "1818296",
+        "deck_id": "EVCQL",
+        "rank": 5,
+        "tourney_size": 4,
+        "participants": 32,
+        "player": "光陰",
+        "friend_code": "NJELL",
+        "venue": "ハリケーンなんば店",
+        "date": "2026-11-15",
+        "pref_code": 27,
+        "variant_cards": [
+          {
+            "name": "hSD14-010",
+            "flag": "in"
+          },
+          {
+            "name": "hBP01-114",
+            "flag": "in"
+          },
+          {
+            "name": "hBP08-056",
+            "flag": "out"
+          },
+          {
+            "name": "hSD01-017",
+            "flag": "out"
+          }
+        ]
+      }
+    ],
+    "prev_id": "51aac2",
+    "prev_period": "2026-11-01~2026-11-14"
+  },
   "fcad57": {
     "name": "博衣こより",
     "class": "黄",
@@ -13492,292 +13890,6 @@
       }
     ],
     "prev_id": "5f2c41",
-    "prev_period": "2026-11-01~2026-11-14"
-  },
-  "51aac2": {
-    "name": "FUWAMOCO",
-    "class": "赤",
-    "oshi_id": "hBP08-003",
-    "member": "FUWAMOCO",
-    "cards": {
-      "hBP08-092": {
-        "avg": 4.0,
-        "ratio": 1.0,
-        "rank": 0.62,
-        "avg_when_used": 4.0
-      },
-      "hBP03-050": {
-        "avg": 3.6667,
-        "ratio": 1.0,
-        "rank": 0.723,
-        "avg_when_used": 3.67
-      },
-      "hBP08-039": {
-        "avg": 3.6667,
-        "ratio": 1.0,
-        "rank": 0.723,
-        "avg_when_used": 3.67
-      },
-      "hBP01-104": {
-        "avg": 3.6667,
-        "ratio": 1.0,
-        "rank": 0.569,
-        "avg_when_used": 3.67
-      },
-      "hBP08-037": {
-        "avg": 3.3333,
-        "ratio": 1.0,
-        "rank": 0.676,
-        "avg_when_used": 3.33
-      },
-      "hSD12-013": {
-        "avg": 3.0,
-        "ratio": 1.0,
-        "rank": 0.801,
-        "avg_when_used": 3.0
-      },
-      "hBP08-034": {
-        "avg": 2.6667,
-        "ratio": 1.0,
-        "rank": 0.555,
-        "avg_when_used": 2.67
-      },
-      "hBP08-059": {
-        "avg": 2.3333,
-        "ratio": 1.0,
-        "rank": 0.693,
-        "avg_when_used": 2.33
-      },
-      "hBP06-090": {
-        "avg": 2.3333,
-        "ratio": 1.0,
-        "rank": 0.475,
-        "avg_when_used": 2.33
-      },
-      "hSD12-014": {
-        "avg": 2.0,
-        "ratio": 1.0,
-        "rank": 0.62,
-        "avg_when_used": 2.0
-      },
-      "hBP03-037": {
-        "avg": 1.6667,
-        "ratio": 1.0,
-        "rank": 0.528,
-        "avg_when_used": 1.67
-      },
-      "hBP05-074": {
-        "avg": 1.6667,
-        "ratio": 1.0,
-        "rank": 0.528,
-        "avg_when_used": 1.67
-      },
-      "hBP08-055": {
-        "avg": 1.3333,
-        "ratio": 1.0,
-        "rank": 0.407,
-        "avg_when_used": 1.33
-      },
-      "hBP08-057": {
-        "avg": 1.3333,
-        "ratio": 1.0,
-        "rank": 0.407,
-        "avg_when_used": 1.33
-      },
-      "hBP07-094": {
-        "avg": 1.3333,
-        "ratio": 1.0,
-        "rank": 0.727,
-        "avg_when_used": 1.33
-      },
-      "hSD01-018": {
-        "avg": 1.3333,
-        "ratio": 0.6667,
-        "rank": 0.407,
-        "avg_when_used": 2.0
-      },
-      "hBP03-038": {
-        "avg": 1.0,
-        "ratio": 1.0,
-        "rank": 0.62,
-        "avg_when_used": 1.0
-      },
-      "hBP03-040": {
-        "avg": 1.0,
-        "ratio": 1.0,
-        "rank": 0.62,
-        "avg_when_used": 1.0
-      },
-      "hBP01-108": {
-        "avg": 1.0,
-        "ratio": 1.0,
-        "rank": 0.62,
-        "avg_when_used": 1.0
-      },
-      "hSD01-017": {
-        "avg": 1.0,
-        "ratio": 0.6667,
-        "rank": 0.241,
-        "avg_when_used": 1.5
-      },
-      "hSD12-015": {
-        "avg": 1.0,
-        "ratio": 0.6667,
-        "rank": 1.0,
-        "avg_when_used": 1.5
-      },
-      "hSD14-010": {
-        "avg": 1.0,
-        "ratio": 0.3333,
-        "rank": 1.0,
-        "avg_when_used": 3.0
-      },
-      "hBP08-035": {
-        "avg": 0.6667,
-        "ratio": 0.3333,
-        "rank": 0.931,
-        "avg_when_used": 2.0
-      },
-      "hBP03-042": {
-        "avg": 0.6667,
-        "ratio": 0.6667,
-        "rank": 0.931,
-        "avg_when_used": 1.0
-      },
-      "hBP08-056": {
-        "avg": 0.6667,
-        "ratio": 0.6667,
-        "rank": 0.465,
-        "avg_when_used": 1.0
-      },
-      "hBP09-098": {
-        "avg": 0.6667,
-        "ratio": 0.3333,
-        "rank": 0.931,
-        "avg_when_used": 2.0
-      },
-      "hSD01-016": {
-        "avg": 0.6667,
-        "ratio": 0.3333,
-        "rank": 0.0,
-        "avg_when_used": 2.0
-      },
-      "hEB01-028": {
-        "avg": 0.3333,
-        "ratio": 0.3333,
-        "rank": 0.821,
-        "avg_when_used": 1.0
-      },
-      "hBP03-039": {
-        "avg": 0.3333,
-        "ratio": 0.3333,
-        "rank": 0.22,
-        "avg_when_used": 1.0
-      },
-      "hBP06-094": {
-        "avg": 0.3333,
-        "ratio": 0.3333,
-        "rank": 0.22,
-        "avg_when_used": 1.0
-      },
-      "hBP01-114": {
-        "avg": 0.3333,
-        "ratio": 0.3333,
-        "rank": 0.821,
-        "avg_when_used": 1.0
-      }
-    },
-    "cheer_cards": {
-      "hY03-001": {
-        "avg": 20.0,
-        "ratio": 1.0
-      }
-    },
-    "decks": [
-      {
-        "event": "1808691",
-        "deck_id": "1QVK8C",
-        "rank": 8,
-        "tourney_size": 4,
-        "participants": 27,
-        "player": "森山",
-        "friend_code": "TWORU",
-        "venue": "CARD SHOP ラリアット！",
-        "date": "2026-11-23",
-        "pref_code": 45,
-        "variant_cards": [
-          {
-            "name": "hBP08-035",
-            "flag": "in"
-          },
-          {
-            "name": "hBP09-098",
-            "flag": "in"
-          }
-        ]
-      },
-      {
-        "event": "1799682",
-        "deck_id": "1R997N",
-        "rank": 8,
-        "tourney_size": 5,
-        "participants": 44,
-        "player": "ノビ",
-        "friend_code": "MYTXC",
-        "venue": "オレタン福岡天神店",
-        "date": "2026-11-21",
-        "pref_code": 40,
-        "variant_cards": [
-          {
-            "name": "hBP03-039",
-            "flag": "in"
-          },
-          {
-            "name": "hBP06-094",
-            "flag": "in"
-          },
-          {
-            "name": "hBP03-042",
-            "flag": "out"
-          },
-          {
-            "name": "hSD12-015",
-            "flag": "out"
-          }
-        ]
-      },
-      {
-        "event": "1818296",
-        "deck_id": "EVCQL",
-        "rank": 5,
-        "tourney_size": 4,
-        "participants": 32,
-        "player": "光陰",
-        "friend_code": "NJELL",
-        "venue": "ハリケーンなんば店",
-        "date": "2026-11-15",
-        "pref_code": 27,
-        "variant_cards": [
-          {
-            "name": "hSD14-010",
-            "flag": "in"
-          },
-          {
-            "name": "hBP01-114",
-            "flag": "in"
-          },
-          {
-            "name": "hBP08-056",
-            "flag": "out"
-          },
-          {
-            "name": "hSD01-017",
-            "flag": "out"
-          }
-        ]
-      }
-    ],
-    "prev_id": "51aac2",
     "prev_period": "2026-11-01~2026-11-14"
   },
   "b512e9": {
