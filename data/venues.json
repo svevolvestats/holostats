@@ -34682,6 +34682,53 @@
   ],
   "カードラボ浜松店": [
     {
+      "date": "2026-12-23",
+      "event_id": "1845470",
+      "participants": 16,
+      "top8": [
+        {
+          "friend_code": "XVQEZ",
+          "deck_id": "11MR6Q",
+          "rank": 1
+        },
+        {
+          "friend_code": "UAUAR",
+          "deck_id": "KH61J",
+          "rank": 2
+        },
+        {
+          "friend_code": "VIHVY",
+          "deck_id": "18063J",
+          "rank": 3
+        },
+        {
+          "friend_code": "FMEED",
+          "deck_id": "ACECG",
+          "rank": 4
+        },
+        {
+          "friend_code": "VUCCP",
+          "deck_id": "1DETJ8",
+          "rank": 5
+        },
+        {
+          "friend_code": "LGMUW",
+          "deck_id": "14Z4GG",
+          "rank": 6
+        },
+        {
+          "friend_code": "RVPZJ",
+          "deck_id": "2U18UG",
+          "rank": 7
+        },
+        {
+          "friend_code": "BVDVI",
+          "deck_id": "1CFJV6",
+          "rank": 8
+        }
+      ]
+    },
+    {
       "date": "2026-11-18",
       "event_id": "1804733",
       "participants": 23,
