@@ -1750,6 +1750,53 @@
   ],
   "CREATIVE STYLE": [
     {
+      "date": "2026-12-24",
+      "event_id": "1862663",
+      "participants": 9,
+      "top8": [
+        {
+          "friend_code": "CABDA",
+          "deck_id": "1VKAME",
+          "rank": 1
+        },
+        {
+          "friend_code": "QUZHP",
+          "deck_id": "231SNC",
+          "rank": 2
+        },
+        {
+          "friend_code": "HQIGQ",
+          "deck_id": "1H1NDA",
+          "rank": 3
+        },
+        {
+          "friend_code": "YWGYD",
+          "deck_id": "Y6LZN",
+          "rank": 4
+        },
+        {
+          "friend_code": "CZDLU",
+          "deck_id": "TR4MA",
+          "rank": 5
+        },
+        {
+          "friend_code": "LAMRL",
+          "deck_id": "118KFN",
+          "rank": 6
+        },
+        {
+          "friend_code": "WBQEM",
+          "deck_id": "16YKTW",
+          "rank": 7
+        },
+        {
+          "friend_code": "JRCPD",
+          "deck_id": "16E6W4",
+          "rank": 8
+        }
+      ]
+    },
+    {
       "date": "2026-12-10",
       "event_id": "1862662",
       "participants": 14,
@@ -44781,6 +44828,53 @@
     }
   ],
   "トレカチャンス日本橋店": [
+    {
+      "date": "2026-12-24",
+      "event_id": "1852659",
+      "participants": 24,
+      "top8": [
+        {
+          "friend_code": "ZMUZF",
+          "deck_id": "1QTX8C",
+          "rank": 1
+        },
+        {
+          "friend_code": "HBRDF",
+          "deck_id": "18UN6C",
+          "rank": 2
+        },
+        {
+          "friend_code": "XZKWB",
+          "deck_id": "1DKSY8",
+          "rank": 3
+        },
+        {
+          "friend_code": "FSZZW",
+          "deck_id": "2W5NQG",
+          "rank": 4
+        },
+        {
+          "friend_code": "GJURM",
+          "deck_id": "1FUWQQ",
+          "rank": 5
+        },
+        {
+          "friend_code": "HKNCF",
+          "deck_id": "84R00",
+          "rank": 6
+        },
+        {
+          "friend_code": "GKAPS",
+          "deck_id": "1P0QN4",
+          "rank": 7
+        },
+        {
+          "friend_code": "OODAW",
+          "deck_id": "202VRJ",
+          "rank": 8
+        }
+      ]
+    },
     {
       "date": "2026-12-16",
       "event_id": "1852658",
