@@ -12,10 +12,6 @@ async function fetchJson(url) {
   }));
   return JSON.parse(text);
 }
-var CRAWLER_RE = /bot|crawler|spider|discord|slack|twitter|facebook|kakao|telegram|whatsapp|line\/|skype|embed|preview|curl|wget|python-requests|pinterest/i;
-function isCrawler(request) {
-  return CRAWLER_RE.test(request.headers.get("user-agent") || "");
-}
 function serveIndex(context) {
   const origin = new URL(context.request.url).origin;
   return context.env.ASSETS.fetch(new Request(`${origin}/index.html`));
@@ -58,6 +54,22 @@ function injectOG(html, { title, description, imageUrl, pageUrl, canonical }) {
   out = out.replace("</head>", `  ${extra}
 </head>`);
   return out;
+}
+async function serveNoindex(context) {
+  const origin = new URL(context.request.url).origin;
+  const indexRes = await context.env.ASSETS.fetch(new Request(`${origin}/index.html`));
+  const html = (await indexRes.text()).replace(/<link rel="canonical"[^>]*>/g, "").replace("</head>", '  <meta name="robots" content="noindex" />\n</head>');
+  return new Response(html, {
+    status: 404,
+    headers: {
+      "Content-Type": "text/html;charset=UTF-8",
+      "Cache-Control": "public, max-age=30",
+      "X-Robots-Tag": "noindex"
+    }
+  });
+}
+function pathCanonical(origin, path) {
+  return `${origin}${path.length > 1 ? path.replace(/\/+$/, "") : path}`;
 }
 var CANONICAL_PARAMS = [
   ["/", ["period", "era"]],
@@ -111,42 +123,58 @@ async function serveWithOG(context, ogProps) {
   });
 }
 
+// holo/_era.js
+var CUP_META_DIR = { bloom: "meta", entry: "entry_meta", selection: "selection_meta" };
+var CUP_JP = { bloom: "\u30D6\u30EB\u30FC\u30E0", entry: "\u30A8\u30F3\u30C8\u30EA\u30FC", selection: "\u30BB\u30EC\u30AF\u30B7\u30E7\u30F3" };
+var ERA_RE = /^h[A-Za-z]+\d+[A-Za-z]?$/;
+var PERIOD_RE = /^\d{4}-\d{2}-\d{2}~\d{4}-\d{2}-\d{2}$/;
+var EraNotFound = class extends Error {
+};
+async function loadEra(origin, key) {
+  const [cup, era, period, extra] = String(key).split(":");
+  if (extra !== void 0 || !CUP_META_DIR[cup] || !ERA_RE.test(era || "") || !PERIOD_RE.test(period || "")) {
+    throw new EraNotFound();
+  }
+  let meta;
+  try {
+    meta = await fetchJson(`${origin}/data/${CUP_META_DIR[cup]}/${era}/${period}/meta.json`);
+  } catch (e) {
+    if (e instanceof SyntaxError || /→ 404$/.test(e?.message || "")) throw new EraNotFound();
+    throw e;
+  }
+  return { cup, era, period, meta };
+}
+
 // holo/archetype/[id].js
 async function onRequest(context) {
   const { params, request } = context;
-  if (!isCrawler(request)) return serveIndex(context);
   const archId = decodeURIComponent(params.id);
   const url = new URL(request.url);
   const origin = url.origin;
-  const eraKey = url.searchParams.get("era") || "";
-  const [cup, era, period] = eraKey.split(":");
+  const eraKey = (url.searchParams.get("era") || "").trim();
+  let loaded;
   try {
-    if (!cup || !era || !period) throw new Error("missing era param");
-    const base = cup === "entry" ? `${origin}/data/entry_meta/${era}/${period}` : `${origin}/data/meta/${era}/${period}`;
-    const [meta, cardImg] = await Promise.all([
-      fetchJson(`${base}/meta.json`),
-      // {oracle_id: full .jpg URL} from scraper/build_og_lookup.py --holo —
-      // parsing oracles+prints (~3MB) overran the Workers CPU limit.
-      fetchJson(`${origin}/data/og/card_img.json`)
-    ]);
-    const arch = meta.archetypes?.find((a) => a.id === archId);
-    if (!arch) throw new Error("not found");
+    if (!eraKey) throw new EraNotFound();
+    loaded = await loadEra(origin, eraKey);
+  } catch (e) {
+    if (e instanceof EraNotFound) return serveNoindex(context);
+    return serveIndex(context);
+  }
+  const { cup, era, period, meta } = loaded;
+  const arch = meta.archetypes?.find((a) => a.id === archId);
+  if (!arch) return serveNoindex(context);
+  try {
+    const cardImg = await fetchJson(`${origin}/data/og/card_img.json`).catch(() => ({}));
     const imageUrl = [...arch.top_cards || [], arch.oshi_id].filter(Boolean).map((id) => cardImg[id]).find(Boolean) || null;
     const archName = arch.name || arch.member || archId;
-    const cupLabel = cup === "entry" ? "\u30A8\u30F3\u30C8\u30EA\u30FC" : "\u30D6\u30EB\u30FC\u30E0";
-    const ctxLabel = `${era} ${cupLabel} ${period}`;
-    const title = `${archName}\uFF08${ctxLabel}\uFF09 | \u30DB\u30ED\u30AB\u7D71\u8A08\u5C40`;
+    const title = `${archName}\uFF08${era} ${CUP_JP[cup]} ${period}\uFF09 | \u30DB\u30ED\u30AB\u7D71\u8A08\u5C40`;
     const winPct = ((arch.win_share ?? 0) * 100).toFixed(2);
     const top8Pct = ((arch.top8_share ?? 0) * 100).toFixed(2);
     const desc = `\u512A\u52DD: ${arch.winner ?? 0}\u56DE(${winPct}%) | TOP8: ${arch.count ?? 0}\u56DE(${top8Pct}%)`;
-    return await serveWithOG(context, {
-      title,
-      description: desc,
-      imageUrl,
-      pageUrl: `${origin}/archetype/${archId}?era=${encodeURIComponent(eraKey)}`
-    });
+    const canonical = `${pathCanonical(origin, `/archetype/${encodeURIComponent(archId)}`)}?era=${encodeURIComponent(eraKey)}`;
+    return await serveWithOG(context, { title, description: desc, imageUrl, pageUrl: canonical, canonical });
   } catch {
-    return context.env.ASSETS.fetch(new Request(`${origin}/index.html`));
+    return serveIndex(context);
   }
 }
 export {

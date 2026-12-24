@@ -12,15 +12,12 @@ async function fetchJson(url) {
   }));
   return JSON.parse(text);
 }
-var CRAWLER_RE = /bot|crawler|spider|discord|slack|twitter|facebook|kakao|telegram|whatsapp|line\/|skype|embed|preview|curl|wget|python-requests|pinterest/i;
-function isCrawler(request) {
-  return CRAWLER_RE.test(request.headers.get("user-agent") || "");
-}
 function serveIndex(context) {
   const origin = new URL(context.request.url).origin;
   return context.env.ASSETS.fetch(new Request(`${origin}/index.html`));
 }
 function ogShard(id) {
+  if (/^\d+$/.test(id)) return `n${Math.floor(Number(id) / 200)}`;
   return id.toLowerCase().split("-")[0].replace(/[^a-z0-9]/g, "") || "_";
 }
 function escapeHtml(str) {
@@ -61,6 +58,22 @@ function injectOG(html, { title, description, imageUrl, pageUrl, canonical }) {
   out = out.replace("</head>", `  ${extra}
 </head>`);
   return out;
+}
+async function serveNoindex(context) {
+  const origin = new URL(context.request.url).origin;
+  const indexRes = await context.env.ASSETS.fetch(new Request(`${origin}/index.html`));
+  const html = (await indexRes.text()).replace(/<link rel="canonical"[^>]*>/g, "").replace("</head>", '  <meta name="robots" content="noindex" />\n</head>');
+  return new Response(html, {
+    status: 404,
+    headers: {
+      "Content-Type": "text/html;charset=UTF-8",
+      "Cache-Control": "public, max-age=30",
+      "X-Robots-Tag": "noindex"
+    }
+  });
+}
+function pathCanonical(origin, path) {
+  return `${origin}${path.length > 1 ? path.replace(/\/+$/, "") : path}`;
 }
 var CANONICAL_PARAMS = [
   ["/", ["period", "era"]],
@@ -119,20 +132,27 @@ async function onRequest(context) {
   const { params, request } = context;
   const cardId = decodeURIComponent(params.id);
   const origin = new URL(request.url).origin;
-  if (!isCrawler(context.request)) return serveIndex(context);
+  let shard;
   try {
-    const shard = await fetchJson(`${origin}/data/og/cards/${ogShard(cardId)}.json`);
-    const hit = shard[cardId.toLowerCase()];
-    if (!hit) throw new Error("not found");
-    const [name, desc, imageUrl] = hit;
+    shard = await fetchJson(`${origin}/data/og/cards/${ogShard(cardId)}.json`);
+  } catch (e) {
+    if (e instanceof SyntaxError || /→ 404$/.test(e?.message || "")) return serveNoindex(context);
+    return serveIndex(context);
+  }
+  const hit = shard[cardId.toLowerCase()];
+  if (!hit) return serveNoindex(context);
+  const [name, desc, imageUrl, oracleId] = hit;
+  const canonical = pathCanonical(origin, `/card/${encodeURIComponent(oracleId || cardId)}`);
+  try {
     return await serveWithOG(context, {
       title: `${name} | \u30DB\u30ED\u30AB\u7D71\u8A08\u5C40`,
       description: desc,
       imageUrl,
-      pageUrl: `${origin}/card/${cardId}`
+      pageUrl: canonical,
+      canonical
     });
   } catch {
-    return context.env.ASSETS.fetch(new Request(`${origin}/index.html`));
+    return serveIndex(context);
   }
 }
 export {
