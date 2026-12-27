@@ -5040,6 +5040,55 @@
       ]
     }
   ],
+  "GIRAFULL 広島店": [
+    {
+      "date": "2026-12-27",
+      "event_id": "1866842",
+      "participants": 27,
+      "top8": [
+        {
+          "friend_code": "BOEDG",
+          "deck_id": "2H0J2L",
+          "rank": 1
+        },
+        {
+          "friend_code": "DRRNN",
+          "deck_id": "1FL73E",
+          "rank": 2
+        },
+        {
+          "friend_code": "VUJPY",
+          "deck_id": "E6QUQ",
+          "rank": 3
+        },
+        {
+          "friend_code": "TBVCJ",
+          "deck_id": "3A92T",
+          "rank": 4
+        },
+        {
+          "friend_code": "UVYGZ",
+          "deck_id": "270C1W",
+          "rank": 5
+        },
+        {
+          "friend_code": "QTJEO",
+          "deck_id": "G3NB6",
+          "rank": 6
+        },
+        {
+          "friend_code": "XNHLT",
+          "deck_id": "QKC6Y",
+          "rank": 7
+        },
+        {
+          "friend_code": "WVSWW",
+          "deck_id": "2F25WY",
+          "rank": 8
+        }
+      ]
+    }
+  ],
   "GIRAFULLオタロード店": [
     {
       "date": "2026-11-21",
@@ -5982,6 +6031,53 @@
     }
   ],
   "Japan TCG Center八王子駅前店": [
+    {
+      "date": "2026-12-27",
+      "event_id": "1852083",
+      "participants": 19,
+      "top8": [
+        {
+          "friend_code": "DKTUQ",
+          "deck_id": "QZ22Q",
+          "rank": 1
+        },
+        {
+          "friend_code": "KUVEE",
+          "deck_id": "TQFFS",
+          "rank": 2
+        },
+        {
+          "friend_code": "HPCCS",
+          "deck_id": "1M56EC",
+          "rank": 3
+        },
+        {
+          "friend_code": "YZCTV",
+          "deck_id": "1D69YU",
+          "rank": 4
+        },
+        {
+          "friend_code": "HTYDX",
+          "deck_id": "13ZNX2",
+          "rank": 5
+        },
+        {
+          "friend_code": "EJKYZ",
+          "deck_id": "A62VN",
+          "rank": 6
+        },
+        {
+          "friend_code": "JEZAL",
+          "deck_id": "BVM92",
+          "rank": 7
+        },
+        {
+          "friend_code": "CPQOU",
+          "deck_id": "1TXP84",
+          "rank": 8
+        }
+      ]
+    },
     {
       "date": "2026-11-29",
       "event_id": "1823906",
@@ -7058,6 +7154,53 @@
     }
   ],
   "Japan TCG Center那覇沖映通り店": [
+    {
+      "date": "2026-12-27",
+      "event_id": "1869841",
+      "participants": 28,
+      "top8": [
+        {
+          "friend_code": "MDFSS",
+          "deck_id": "2C49KN",
+          "rank": 1
+        },
+        {
+          "friend_code": "LZRXV",
+          "deck_id": "1W5V4U",
+          "rank": 2
+        },
+        {
+          "friend_code": "IWXJN",
+          "deck_id": "PEJFJ",
+          "rank": 3
+        },
+        {
+          "friend_code": "RYNMA",
+          "deck_id": "19UL6L",
+          "rank": 4
+        },
+        {
+          "friend_code": "JESMF",
+          "deck_id": "93GGC",
+          "rank": 5
+        },
+        {
+          "friend_code": "WDJUS",
+          "deck_id": "93404",
+          "rank": 6
+        },
+        {
+          "friend_code": "LAMUR",
+          "deck_id": "19PCZW",
+          "rank": 7
+        },
+        {
+          "friend_code": "ZMFKD",
+          "deck_id": "MSK0Q",
+          "rank": 8
+        }
+      ]
+    },
     {
       "date": "2026-12-12",
       "event_id": "1869842",
@@ -12516,6 +12659,53 @@
   ],
   "オレタン福岡天神店": [
     {
+      "date": "2026-12-27",
+      "event_id": "1844594",
+      "participants": 39,
+      "top8": [
+        {
+          "friend_code": "VYSRZ",
+          "deck_id": "1CHD2Y",
+          "rank": 1
+        },
+        {
+          "friend_code": "CBWMB",
+          "deck_id": "1JCH9S",
+          "rank": 2
+        },
+        {
+          "friend_code": "FNFMP",
+          "deck_id": "1Z90CQ",
+          "rank": 3
+        },
+        {
+          "friend_code": "GBFUH",
+          "deck_id": "YXT3E",
+          "rank": 4
+        },
+        {
+          "friend_code": "SQAKK",
+          "deck_id": "Q8HCQ",
+          "rank": 5
+        },
+        {
+          "friend_code": "AXHJQ",
+          "deck_id": "BEQMN",
+          "rank": 6
+        },
+        {
+          "friend_code": "CZQXB",
+          "deck_id": "1PKS1N",
+          "rank": 7
+        },
+        {
+          "friend_code": "QEVOD",
+          "deck_id": "9Y7NL",
+          "rank": 8
+        }
+      ]
+    },
+    {
       "date": "2026-12-13",
       "event_id": "1844593",
       "participants": 51,
@@ -15382,6 +15572,53 @@
     }
   ],
   "カードゲームショップオレタン松山店": [
+    {
+      "date": "2026-12-27",
+      "event_id": "1847947",
+      "participants": 16,
+      "top8": [
+        {
+          "friend_code": "QYZMK",
+          "deck_id": "1T9E24",
+          "rank": 1
+        },
+        {
+          "friend_code": "DWJRP",
+          "deck_id": "XMW2Y",
+          "rank": 2
+        },
+        {
+          "friend_code": "XGYNX",
+          "deck_id": "Y30BJ",
+          "rank": 3
+        },
+        {
+          "friend_code": "KHMHP",
+          "deck_id": "1JE76G",
+          "rank": 4
+        },
+        {
+          "friend_code": "WAGGO",
+          "deck_id": "SSNCQ",
+          "rank": 5
+        },
+        {
+          "friend_code": "GCPZQ",
+          "deck_id": "128WF2",
+          "rank": 6
+        },
+        {
+          "friend_code": "LYVLP",
+          "deck_id": "11H5LC",
+          "rank": 7
+        },
+        {
+          "friend_code": "UCUJR",
+          "deck_id": "1KD4M6",
+          "rank": 8
+        }
+      ]
+    },
     {
       "date": "2026-12-12",
       "event_id": "1847946",
@@ -22244,6 +22481,53 @@
   ],
   "カードボックス広島店": [
     {
+      "date": "2026-12-27",
+      "event_id": "1859856",
+      "participants": 16,
+      "top8": [
+        {
+          "friend_code": "LJTUD",
+          "deck_id": "VF26G",
+          "rank": 1
+        },
+        {
+          "friend_code": "GMBEU",
+          "deck_id": "MDN16",
+          "rank": 2
+        },
+        {
+          "friend_code": "VINYH",
+          "deck_id": "1RPDZA",
+          "rank": 3
+        },
+        {
+          "friend_code": "XHJOO",
+          "deck_id": "1ZUHBN",
+          "rank": 4
+        },
+        {
+          "friend_code": "NNMCA",
+          "deck_id": "ZLZKS",
+          "rank": 5
+        },
+        {
+          "friend_code": "HRHZS",
+          "deck_id": "1MXU9E",
+          "rank": 6
+        },
+        {
+          "friend_code": "SXSGL",
+          "deck_id": "S9PNY",
+          "rank": 7
+        },
+        {
+          "friend_code": "ZSCAR",
+          "deck_id": "1U655A",
+          "rank": 8
+        }
+      ]
+    },
+    {
       "date": "2026-11-15",
       "event_id": "1821624",
       "participants": 27,
@@ -28112,6 +28396,53 @@
     }
   ],
   "カードラボ名古屋大須店": [
+    {
+      "date": "2026-12-27",
+      "event_id": "1847343",
+      "participants": 32,
+      "top8": [
+        {
+          "friend_code": "DJJYT",
+          "deck_id": "QWBQ8",
+          "rank": 1
+        },
+        {
+          "friend_code": "XDSKV",
+          "deck_id": "12RYEC",
+          "rank": 2
+        },
+        {
+          "friend_code": "KOFJC",
+          "deck_id": "2T0XW0",
+          "rank": 3
+        },
+        {
+          "friend_code": "HPKHW",
+          "deck_id": "2C18QG",
+          "rank": 4
+        },
+        {
+          "friend_code": "RKRDA",
+          "deck_id": "JCD16",
+          "rank": 5
+        },
+        {
+          "friend_code": "ZIAJI",
+          "deck_id": "1RHVK6",
+          "rank": 6
+        },
+        {
+          "friend_code": "ELDNO",
+          "deck_id": "C5JJG",
+          "rank": 7
+        },
+        {
+          "friend_code": "EBERR",
+          "deck_id": "1B01V2",
+          "rank": 8
+        }
+      ]
+    },
     {
       "date": "2026-11-29",
       "event_id": "1832949",
@@ -43254,6 +43585,53 @@
   ],
   "トレカショップ竜のしっぽ 姫路店": [
     {
+      "date": "2026-12-27",
+      "event_id": "1843622",
+      "participants": 16,
+      "top8": [
+        {
+          "friend_code": "BMPTR",
+          "deck_id": "1BYREG",
+          "rank": 1
+        },
+        {
+          "friend_code": "TADAX",
+          "deck_id": "1A6BM2",
+          "rank": 2
+        },
+        {
+          "friend_code": "ZFGEU",
+          "deck_id": "17F3R2",
+          "rank": 3
+        },
+        {
+          "friend_code": "XSYMP",
+          "deck_id": "EB3H2",
+          "rank": 4
+        },
+        {
+          "friend_code": "FHDAQ",
+          "deck_id": "1SKAJU",
+          "rank": 5
+        },
+        {
+          "friend_code": "RGMMN",
+          "deck_id": "1FW46L",
+          "rank": 6
+        },
+        {
+          "friend_code": "XIKLO",
+          "deck_id": "96MGQ",
+          "rank": 7
+        },
+        {
+          "friend_code": "BRNPY",
+          "deck_id": "1MK7JG",
+          "rank": 8
+        }
+      ]
+    },
+    {
       "date": "2026-11-29",
       "event_id": "1795413",
       "participants": 14,
@@ -44242,6 +44620,53 @@
     }
   ],
   "トレカショップ竜のしっぽ梅田NU茶屋町店": [
+    {
+      "date": "2026-12-27",
+      "event_id": "1872555",
+      "participants": 13,
+      "top8": [
+        {
+          "friend_code": "JRCPD",
+          "deck_id": "CP5NQ",
+          "rank": 1
+        },
+        {
+          "friend_code": "XTOVN",
+          "deck_id": "231W40",
+          "rank": 2
+        },
+        {
+          "friend_code": "PLPSB",
+          "deck_id": "WJXHN",
+          "rank": 2
+        },
+        {
+          "friend_code": "AHEOS",
+          "deck_id": "RA1K2",
+          "rank": 4
+        },
+        {
+          "friend_code": "SNBGT",
+          "deck_id": "1G7T1S",
+          "rank": 5
+        },
+        {
+          "friend_code": "UMJNJ",
+          "deck_id": "1VVSRN",
+          "rank": 6
+        },
+        {
+          "friend_code": "IVYIG",
+          "deck_id": "SX3CL",
+          "rank": 7
+        },
+        {
+          "friend_code": "BNKAR",
+          "deck_id": "ED71J",
+          "rank": 8
+        }
+      ]
+    },
     {
       "date": "2026-12-08",
       "event_id": "1872554",
@@ -49753,6 +50178,53 @@
     }
   ],
   "トレーディングカードゲームショップ193秋葉原店": [
+    {
+      "date": "2026-12-27",
+      "event_id": "1850779",
+      "participants": 48,
+      "top8": [
+        {
+          "friend_code": "UORMD",
+          "deck_id": "VQH7J",
+          "rank": 1
+        },
+        {
+          "friend_code": "EBSFX",
+          "deck_id": "1J0EQG",
+          "rank": 2
+        },
+        {
+          "friend_code": "KUSMJ",
+          "deck_id": "1VSRWG",
+          "rank": 3
+        },
+        {
+          "friend_code": "CVJWG",
+          "deck_id": "1BJMM6",
+          "rank": 4
+        },
+        {
+          "friend_code": "NBWLE",
+          "deck_id": "12P04G",
+          "rank": 5
+        },
+        {
+          "friend_code": "CDNBX",
+          "deck_id": "BBT8L",
+          "rank": 6
+        },
+        {
+          "friend_code": "UNAEO",
+          "deck_id": "12P7X6",
+          "rank": 7
+        },
+        {
+          "friend_code": "HMXBS",
+          "deck_id": "J1QC4",
+          "rank": 8
+        }
+      ]
+    },
     {
       "date": "2026-12-19",
       "event_id": "1850778",
@@ -57069,6 +57541,53 @@
   ],
   "ビデオ100徳島藍住店": [
     {
+      "date": "2026-12-27",
+      "event_id": "1844436",
+      "participants": 19,
+      "top8": [
+        {
+          "friend_code": "MKKXL",
+          "deck_id": "2T68HE",
+          "rank": 1
+        },
+        {
+          "friend_code": "YTZNQ",
+          "deck_id": "19D78L",
+          "rank": 2
+        },
+        {
+          "friend_code": "BWSEA",
+          "deck_id": "2A5CDW",
+          "rank": 3
+        },
+        {
+          "friend_code": "BRWAZ",
+          "deck_id": "XRPHS",
+          "rank": 4
+        },
+        {
+          "friend_code": "JDXAT",
+          "deck_id": "22318L",
+          "rank": 5
+        },
+        {
+          "friend_code": "EDTMP",
+          "deck_id": "QXTPN",
+          "rank": 6
+        },
+        {
+          "friend_code": "KSSML",
+          "deck_id": "HHB60",
+          "rank": 7
+        },
+        {
+          "friend_code": "TIQHK",
+          "deck_id": "92VNC",
+          "rank": 8
+        }
+      ]
+    },
+    {
       "date": "2026-11-28",
       "event_id": "1801133",
       "participants": 16,
@@ -62843,6 +63362,53 @@
   ],
   "ホビーステーション 津田沼店": [
     {
+      "date": "2026-12-27",
+      "event_id": "1861761",
+      "participants": 28,
+      "top8": [
+        {
+          "friend_code": "AFDBF",
+          "deck_id": "TFH3W",
+          "rank": 1
+        },
+        {
+          "friend_code": "KQGTJ",
+          "deck_id": "18T7S8",
+          "rank": 2
+        },
+        {
+          "friend_code": "DWOQX",
+          "deck_id": "11G0PS",
+          "rank": 3
+        },
+        {
+          "friend_code": "SRUHT",
+          "deck_id": "1BVFX6",
+          "rank": 4
+        },
+        {
+          "friend_code": "AZIXK",
+          "deck_id": "1KA3S0",
+          "rank": 5
+        },
+        {
+          "friend_code": "AGOBM",
+          "deck_id": "C4JP2",
+          "rank": 6
+        },
+        {
+          "friend_code": "QKKMQ",
+          "deck_id": "11G2EL",
+          "rank": 7
+        },
+        {
+          "friend_code": "NUIKR",
+          "deck_id": "1RP5B6",
+          "rank": 8
+        }
+      ]
+    },
+    {
       "date": "2026-12-06",
       "event_id": "1861760",
       "participants": 47,
@@ -62985,6 +63551,53 @@
     }
   ],
   "ホビーステーション 神戸三宮店": [
+    {
+      "date": "2026-12-27",
+      "event_id": "1864596",
+      "participants": 12,
+      "top8": [
+        {
+          "friend_code": "HTNAF",
+          "deck_id": "281Z4C",
+          "rank": 1
+        },
+        {
+          "friend_code": "ZZMGI",
+          "deck_id": "US79E",
+          "rank": 2
+        },
+        {
+          "friend_code": "GRBUD",
+          "deck_id": "1E21BW",
+          "rank": 3
+        },
+        {
+          "friend_code": "WSNWN",
+          "deck_id": "1N74Q8",
+          "rank": 4
+        },
+        {
+          "friend_code": "UNKRI",
+          "deck_id": "1C7F4C",
+          "rank": 5
+        },
+        {
+          "friend_code": "VELZF",
+          "deck_id": "11UQ0Y",
+          "rank": 6
+        },
+        {
+          "friend_code": "XVQAX",
+          "deck_id": "GAK5W",
+          "rank": 7
+        },
+        {
+          "friend_code": "FSZZW",
+          "deck_id": "2W5NQG",
+          "rank": 8
+        }
+      ]
+    },
     {
       "date": "2026-12-20",
       "event_id": "1864595",
