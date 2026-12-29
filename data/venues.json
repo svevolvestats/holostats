@@ -28963,6 +28963,53 @@
   ],
   "カードラボ名古屋駅前店": [
     {
+      "date": "2026-12-29",
+      "event_id": "1842652",
+      "participants": 32,
+      "top8": [
+        {
+          "friend_code": "JCUWP",
+          "deck_id": "1V9ZLW",
+          "rank": 1
+        },
+        {
+          "friend_code": "LXNXX",
+          "deck_id": "LPM6G",
+          "rank": 2
+        },
+        {
+          "friend_code": "AGEOF",
+          "deck_id": "18K9E2",
+          "rank": 3
+        },
+        {
+          "friend_code": "IUAIT",
+          "deck_id": "SF60C",
+          "rank": 4
+        },
+        {
+          "friend_code": "IGIXV",
+          "deck_id": "CVH5J",
+          "rank": 5
+        },
+        {
+          "friend_code": "SLUWS",
+          "deck_id": "2C0232",
+          "rank": 6
+        },
+        {
+          "friend_code": "FDHRZ",
+          "deck_id": "19HLZ8",
+          "rank": 7
+        },
+        {
+          "friend_code": "TKAMS",
+          "deck_id": "105VEJ",
+          "rank": 8
+        }
+      ]
+    },
+    {
       "date": "2026-11-01",
       "event_id": "1802768",
       "participants": 30,

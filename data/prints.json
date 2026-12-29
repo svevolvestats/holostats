@@ -564,7 +564,7 @@
     "prices": {
       "mercard": {
         "price": 120,
-        "sold_out": true,
+        "sold_out": false,
         "date": "2026-12-29"
       }
     }
@@ -582,7 +582,7 @@
     "mercard_id": 29,
     "prices": {
       "mercard": {
-        "price": 5480,
+        "price": 4980,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -602,7 +602,7 @@
     "prices": {
       "mercard": {
         "price": 120,
-        "sold_out": true,
+        "sold_out": false,
         "date": "2026-12-29"
       }
     }
@@ -1134,7 +1134,7 @@
     "prices": {
       "mercard": {
         "price": 80,
-        "sold_out": true,
+        "sold_out": false,
         "date": "2026-12-29"
       }
     }
@@ -1571,7 +1571,7 @@
     "prices": {
       "mercard": {
         "price": 380,
-        "sold_out": true,
+        "sold_out": false,
         "date": "2026-12-29"
       }
     }
@@ -1666,7 +1666,7 @@
     "prices": {
       "mercard": {
         "price": 480,
-        "sold_out": true,
+        "sold_out": false,
         "date": "2026-12-29"
       }
     }
@@ -1989,7 +1989,7 @@
     "prices": {
       "mercard": {
         "price": 380,
-        "sold_out": true,
+        "sold_out": false,
         "date": "2026-12-29"
       }
     }
@@ -2293,7 +2293,7 @@
     "prices": {
       "mercard": {
         "price": 580,
-        "sold_out": true,
+        "sold_out": false,
         "date": "2026-12-29"
       }
     }
@@ -3490,7 +3490,7 @@
     "prices": {
       "mercard": {
         "price": 980,
-        "sold_out": true,
+        "sold_out": false,
         "date": "2026-12-29"
       }
     }
@@ -3565,7 +3565,7 @@
     "mercard_id": 179,
     "prices": {
       "mercard": {
-        "price": 480,
+        "price": 380,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -3641,7 +3641,7 @@
     "mercard_id": 186,
     "prices": {
       "mercard": {
-        "price": 580,
+        "price": 480,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -4013,7 +4013,7 @@
     "mercard_id": 278,
     "prices": {
       "mercard": {
-        "price": 280,
+        "price": 180,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -4146,7 +4146,7 @@
     "mercard_id": 277,
     "prices": {
       "mercard": {
-        "price": 480,
+        "price": 380,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -5078,7 +5078,7 @@
     "prices": {
       "mercard": {
         "price": 80,
-        "sold_out": true,
+        "sold_out": false,
         "date": "2026-12-29"
       }
     }
@@ -5116,7 +5116,7 @@
     "prices": {
       "mercard": {
         "price": 180,
-        "sold_out": true,
+        "sold_out": false,
         "date": "2026-12-29"
       }
     }
@@ -5666,7 +5666,7 @@
     "mercard_id": 569,
     "prices": {
       "mercard": {
-        "price": 380,
+        "price": 280,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -5800,7 +5800,7 @@
     "prices": {
       "mercard": {
         "price": 120,
-        "sold_out": true,
+        "sold_out": false,
         "date": "2026-12-29"
       }
     }
@@ -6673,7 +6673,7 @@
     "mercard_id": 694,
     "prices": {
       "mercard": {
-        "price": 120,
+        "price": 80,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -7205,7 +7205,7 @@
     "mercard_id": 590,
     "prices": {
       "mercard": {
-        "price": 280,
+        "price": 180,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -7586,7 +7586,7 @@
     "prices": {
       "mercard": {
         "price": 1480,
-        "sold_out": true,
+        "sold_out": false,
         "date": "2026-12-29"
       }
     }
@@ -7604,7 +7604,7 @@
     "mercard_id": 539,
     "prices": {
       "mercard": {
-        "price": 680,
+        "price": 580,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -7623,7 +7623,7 @@
     "mercard_id": 524,
     "prices": {
       "mercard": {
-        "price": 8980,
+        "price": 7980,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -7718,7 +7718,7 @@
     "mercard_id": 602,
     "prices": {
       "mercard": {
-        "price": 1780,
+        "price": 1480,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -7908,7 +7908,7 @@
     "mercard_id": 528,
     "prices": {
       "mercard": {
-        "price": 4980,
+        "price": 4480,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -8118,7 +8118,7 @@
     "prices": {
       "mercard": {
         "price": 180,
-        "sold_out": true,
+        "sold_out": false,
         "date": "2026-12-29"
       }
     }
@@ -8212,7 +8212,7 @@
     "mercard_id": 551,
     "prices": {
       "mercard": {
-        "price": 480,
+        "price": 380,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -8288,7 +8288,7 @@
     "mercard_id": 552,
     "prices": {
       "mercard": {
-        "price": 280,
+        "price": 180,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -8649,7 +8649,7 @@
     "mercard_id": 624,
     "prices": {
       "mercard": {
-        "price": 780,
+        "price": 580,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -9048,7 +9048,7 @@
     "mercard_id": 509,
     "prices": {
       "mercard": {
-        "price": 2480,
+        "price": 2180,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -9105,7 +9105,7 @@
     "mercard_id": 512,
     "prices": {
       "mercard": {
-        "price": 1980,
+        "price": 1780,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -10680,7 +10680,7 @@
     "mercard_id": 1054,
     "prices": {
       "mercard": {
-        "price": 180,
+        "price": 120,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -10737,7 +10737,7 @@
     "mercard_id": 1057,
     "prices": {
       "mercard": {
-        "price": 180,
+        "price": 120,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -12827,7 +12827,7 @@
     "mercard_id": 1176,
     "prices": {
       "mercard": {
-        "price": 5480,
+        "price": 4980,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -12922,7 +12922,7 @@
     "mercard_id": 1179,
     "prices": {
       "mercard": {
-        "price": 8980,
+        "price": 7980,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -13246,7 +13246,7 @@
     "prices": {
       "mercard": {
         "price": 480,
-        "sold_out": true,
+        "sold_out": false,
         "date": "2026-12-29"
       }
     }
@@ -13265,7 +13265,7 @@
     "prices": {
       "mercard": {
         "price": 480,
-        "sold_out": true,
+        "sold_out": false,
         "date": "2026-12-29"
       }
     }
@@ -13435,7 +13435,7 @@
     "mercard_id": 1203,
     "prices": {
       "mercard": {
-        "price": 1280,
+        "price": 1080,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -13796,7 +13796,7 @@
     "mercard_id": 1213,
     "prices": {
       "mercard": {
-        "price": 480,
+        "price": 380,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -13815,7 +13815,7 @@
     "mercard_id": 1210,
     "prices": {
       "mercard": {
-        "price": 1980,
+        "price": 1480,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -13853,7 +13853,7 @@
     "mercard_id": 1245,
     "prices": {
       "mercard": {
-        "price": 280,
+        "price": 180,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -13891,7 +13891,7 @@
     "mercard_id": 1214,
     "prices": {
       "mercard": {
-        "price": 580,
+        "price": 480,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -13911,7 +13911,7 @@
     "prices": {
       "mercard": {
         "price": 780,
-        "sold_out": true,
+        "sold_out": false,
         "date": "2026-12-29"
       }
     }
@@ -14062,7 +14062,7 @@
     "mercard_id": 1217,
     "prices": {
       "mercard": {
-        "price": 480,
+        "price": 380,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -14157,7 +14157,7 @@
     "mercard_id": 1254,
     "prices": {
       "mercard": {
-        "price": 580,
+        "price": 480,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -14195,7 +14195,7 @@
     "mercard_id": 1220,
     "prices": {
       "mercard": {
-        "price": 280,
+        "price": 180,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -14272,7 +14272,7 @@
     "prices": {
       "mercard": {
         "price": 380,
-        "sold_out": false,
+        "sold_out": true,
         "date": "2026-12-29"
       }
     }
@@ -14424,7 +14424,7 @@
     "prices": {
       "mercard": {
         "price": 580,
-        "sold_out": true,
+        "sold_out": false,
         "date": "2026-12-29"
       }
     }
@@ -14727,7 +14727,7 @@
     "mercard_id": 1272,
     "prices": {
       "mercard": {
-        "price": 780,
+        "price": 580,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -15126,7 +15126,7 @@
     "mercard_id": 1293,
     "prices": {
       "mercard": {
-        "price": 3980,
+        "price": 3480,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -15164,7 +15164,7 @@
     "mercard_id": 1295,
     "prices": {
       "mercard": {
-        "price": 2180,
+        "price": 1980,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -15278,7 +15278,7 @@
     "mercard_id": 1052,
     "prices": {
       "mercard": {
-        "price": 3480,
+        "price": 3280,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -15759,7 +15759,7 @@
     "mercard_id": 1483,
     "prices": {
       "mercard": {
-        "price": 248000,
+        "price": 238000,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -15893,7 +15893,7 @@
     "prices": {
       "mercard": {
         "price": 1480,
-        "sold_out": true,
+        "sold_out": false,
         "date": "2026-12-29"
       }
     }
@@ -15931,7 +15931,7 @@
     "prices": {
       "mercard": {
         "price": 120,
-        "sold_out": true,
+        "sold_out": false,
         "date": "2026-12-29"
       }
     }
@@ -15950,7 +15950,7 @@
     "prices": {
       "mercard": {
         "price": 180,
-        "sold_out": true,
+        "sold_out": false,
         "date": "2026-12-29"
       }
     }
@@ -16330,7 +16330,7 @@
     "prices": {
       "mercard": {
         "price": 180,
-        "sold_out": true,
+        "sold_out": false,
         "date": "2026-12-29"
       }
     }
@@ -16368,7 +16368,7 @@
     "prices": {
       "mercard": {
         "price": 120,
-        "sold_out": true,
+        "sold_out": false,
         "date": "2026-12-29"
       }
     }
@@ -16709,7 +16709,7 @@
     "mercard_id": 1680,
     "prices": {
       "mercard": {
-        "price": 380,
+        "price": 280,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -18325,7 +18325,7 @@
     "prices": {
       "mercard": {
         "price": 24800,
-        "sold_out": true,
+        "sold_out": false,
         "date": "2026-12-29"
       }
     }
@@ -18343,7 +18343,7 @@
     "mercard_id": 1602,
     "prices": {
       "mercard": {
-        "price": 8980,
+        "price": 7980,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -18362,8 +18362,8 @@
     "mercard_id": 1603,
     "prices": {
       "mercard": {
-        "price": 8980,
-        "sold_out": false,
+        "price": 7980,
+        "sold_out": true,
         "date": "2026-12-29"
       }
     }
@@ -18400,7 +18400,7 @@
     "mercard_id": 1605,
     "prices": {
       "mercard": {
-        "price": 7980,
+        "price": 7480,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -18495,7 +18495,7 @@
     "mercard_id": 1632,
     "prices": {
       "mercard": {
-        "price": 780,
+        "price": 680,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -18610,7 +18610,7 @@
     "prices": {
       "mercard": {
         "price": 480,
-        "sold_out": true,
+        "sold_out": false,
         "date": "2026-12-29"
       }
     }
@@ -18704,7 +18704,7 @@
     "mercard_id": 1637,
     "prices": {
       "mercard": {
-        "price": 480,
+        "price": 380,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -18761,7 +18761,7 @@
     "mercard_id": 1639,
     "prices": {
       "mercard": {
-        "price": 580,
+        "price": 480,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -18837,7 +18837,7 @@
     "mercard_id": 1641,
     "prices": {
       "mercard": {
-        "price": 280,
+        "price": 180,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -18933,7 +18933,7 @@
     "prices": {
       "mercard": {
         "price": 380,
-        "sold_out": true,
+        "sold_out": false,
         "date": "2026-12-29"
       }
     }
@@ -18989,7 +18989,7 @@
     "mercard_id": 1777,
     "prices": {
       "mercard": {
-        "price": 280,
+        "price": 180,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -19008,7 +19008,7 @@
     "mercard_id": 1778,
     "prices": {
       "mercard": {
-        "price": 680,
+        "price": 580,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -19027,7 +19027,7 @@
     "mercard_id": 1645,
     "prices": {
       "mercard": {
-        "price": 480,
+        "price": 380,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -19122,7 +19122,7 @@
     "mercard_id": 1646,
     "prices": {
       "mercard": {
-        "price": 680,
+        "price": 580,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -19161,7 +19161,7 @@
     "prices": {
       "mercard": {
         "price": 3780,
-        "sold_out": true,
+        "sold_out": false,
         "date": "2026-12-29"
       }
     }
@@ -19445,7 +19445,7 @@
     "mercard_id": 1654,
     "prices": {
       "mercard": {
-        "price": 480,
+        "price": 380,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -19958,7 +19958,7 @@
     "mercard_id": 1820,
     "prices": {
       "mercard": {
-        "price": 1780,
+        "price": 1680,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -20072,7 +20072,7 @@
     "mercard_id": 1807,
     "prices": {
       "mercard": {
-        "price": 380,
+        "price": 280,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -20110,7 +20110,7 @@
     "mercard_id": 1662,
     "prices": {
       "mercard": {
-        "price": 2480,
+        "price": 2180,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -20300,7 +20300,7 @@
     "mercard_id": 1818,
     "prices": {
       "mercard": {
-        "price": 1980,
+        "price": 1780,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -20414,7 +20414,7 @@
     "mercard_id": 1614,
     "prices": {
       "mercard": {
-        "price": 1680,
+        "price": 1480,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -20452,7 +20452,7 @@
     "mercard_id": 1616,
     "prices": {
       "mercard": {
-        "price": 980,
+        "price": 880,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -20490,7 +20490,7 @@
     "mercard_id": 1618,
     "prices": {
       "mercard": {
-        "price": 2180,
+        "price": 1980,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -20509,7 +20509,7 @@
     "mercard_id": 1619,
     "prices": {
       "mercard": {
-        "price": 2480,
+        "price": 2180,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -20718,7 +20718,7 @@
     "mercard_id": 2050,
     "prices": {
       "mercard": {
-        "price": 12800,
+        "price": 11800,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -20767,7 +20767,7 @@
     "mercard_id": 2076,
     "prices": {
       "mercard": {
-        "price": 158000,
+        "price": 148000,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -21319,7 +21319,7 @@
     "prices": {
       "mercard": {
         "price": 3980,
-        "sold_out": true,
+        "sold_out": false,
         "date": "2026-12-29"
       }
     }
@@ -21338,7 +21338,7 @@
     "prices": {
       "mercard": {
         "price": 4480,
-        "sold_out": true,
+        "sold_out": false,
         "date": "2026-12-29"
       }
     }
@@ -21357,7 +21357,7 @@
     "prices": {
       "mercard": {
         "price": 3480,
-        "sold_out": true,
+        "sold_out": false,
         "date": "2026-12-29"
       }
     }
@@ -21376,7 +21376,7 @@
     "prices": {
       "mercard": {
         "price": 3480,
-        "sold_out": true,
+        "sold_out": false,
         "date": "2026-12-29"
       }
     }
@@ -21680,7 +21680,7 @@
     "prices": {
       "mercard": {
         "price": 380,
-        "sold_out": true,
+        "sold_out": false,
         "date": "2026-12-29"
       }
     }
@@ -22134,7 +22134,7 @@
     "prices": {
       "mercard": {
         "price": 280,
-        "sold_out": false,
+        "sold_out": true,
         "date": "2026-12-29"
       }
     }
@@ -23863,7 +23863,7 @@
     "prices": {
       "mercard": {
         "price": 780,
-        "sold_out": true,
+        "sold_out": false,
         "date": "2026-12-29"
       }
     }
@@ -24300,7 +24300,7 @@
     "prices": {
       "mercard": {
         "price": 280,
-        "sold_out": true,
+        "sold_out": false,
         "date": "2026-12-29"
       }
     }
@@ -24889,7 +24889,7 @@
     "prices": {
       "mercard": {
         "price": 580,
-        "sold_out": true,
+        "sold_out": false,
         "date": "2026-12-29"
       }
     }
@@ -25288,7 +25288,7 @@
     "prices": {
       "mercard": {
         "price": 380,
-        "sold_out": true,
+        "sold_out": false,
         "date": "2026-12-29"
       }
     }
@@ -25307,7 +25307,7 @@
     "prices": {
       "mercard": {
         "price": 380,
-        "sold_out": true,
+        "sold_out": false,
         "date": "2026-12-29"
       }
     }
@@ -25401,7 +25401,7 @@
     "mercard_id": 2380,
     "prices": {
       "mercard": {
-        "price": 480,
+        "price": 380,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -25668,7 +25668,7 @@
     "prices": {
       "mercard": {
         "price": 380,
-        "sold_out": true,
+        "sold_out": false,
         "date": "2026-12-29"
       }
     }
@@ -25838,7 +25838,7 @@
     "mercard_id": 2439,
     "prices": {
       "mercard": {
-        "price": 3480,
+        "price": 2980,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -25952,7 +25952,7 @@
     "mercard_id": 2389,
     "prices": {
       "mercard": {
-        "price": 4980,
+        "price": 4480,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -26124,7 +26124,7 @@
     "prices": {
       "mercard": {
         "price": 1380,
-        "sold_out": true,
+        "sold_out": false,
         "date": "2026-12-29"
       }
     }
@@ -26495,7 +26495,7 @@
     "mercard_id": 2727,
     "prices": {
       "mercard": {
-        "price": 3780,
+        "price": 3480,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -26913,7 +26913,7 @@
     "mercard_id": 3068,
     "prices": {
       "mercard": {
-        "price": 3980,
+        "price": 3480,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -26932,7 +26932,7 @@
     "mercard_id": 3069,
     "prices": {
       "mercard": {
-        "price": 5980,
+        "price": 5480,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -26970,7 +26970,7 @@
     "mercard_id": 3071,
     "prices": {
       "mercard": {
-        "price": 6480,
+        "price": 5980,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -26989,7 +26989,7 @@
     "mercard_id": 3072,
     "prices": {
       "mercard": {
-        "price": 8980,
+        "price": 7980,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -27370,7 +27370,7 @@
     "mercard_id": 3035,
     "prices": {
       "mercard": {
-        "price": 380,
+        "price": 280,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -27674,7 +27674,7 @@
     "mercard_id": 3051,
     "prices": {
       "mercard": {
-        "price": 380,
+        "price": 280,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -28701,7 +28701,7 @@
     "prices": {
       "mercard": {
         "price": 280,
-        "sold_out": true,
+        "sold_out": false,
         "date": "2026-12-29"
       }
     }
@@ -29460,7 +29460,7 @@
     "mercard_id": 3356,
     "prices": {
       "mercard": {
-        "price": 180,
+        "price": 280,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -30430,7 +30430,7 @@
     "prices": {
       "mercard": {
         "price": 780,
-        "sold_out": true,
+        "sold_out": false,
         "date": "2026-12-29"
       }
     }
@@ -30696,7 +30696,7 @@
     "prices": {
       "mercard": {
         "price": 1180,
-        "sold_out": true,
+        "sold_out": false,
         "date": "2026-12-29"
       }
     }
@@ -30866,7 +30866,7 @@
     "mercard_id": 3186,
     "prices": {
       "mercard": {
-        "price": 780,
+        "price": 580,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -31304,7 +31304,7 @@
     "prices": {
       "mercard": {
         "price": 280,
-        "sold_out": true,
+        "sold_out": false,
         "date": "2026-12-29"
       }
     }
@@ -31740,7 +31740,7 @@
     "mercard_id": 3246,
     "prices": {
       "mercard": {
-        "price": 1780,
+        "price": 1680,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -31816,7 +31816,7 @@
     "mercard_id": 3250,
     "prices": {
       "mercard": {
-        "price": 580,
+        "price": 480,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -32139,7 +32139,7 @@
     "mercard_id": 3157,
     "prices": {
       "mercard": {
-        "price": 5480,
+        "price": 4980,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -32177,7 +32177,7 @@
     "mercard_id": 3259,
     "prices": {
       "mercard": {
-        "price": 1780,
+        "price": 1480,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -32234,7 +32234,7 @@
     "mercard_id": 3262,
     "prices": {
       "mercard": {
-        "price": 1380,
+        "price": 1280,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -32254,7 +32254,7 @@
     "prices": {
       "mercard": {
         "price": 1380,
-        "sold_out": true,
+        "sold_out": false,
         "date": "2026-12-29"
       }
     }
@@ -32500,7 +32500,7 @@
     "mercard_id": 3113,
     "prices": {
       "mercard": {
-        "price": 6980,
+        "price": 5980,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -32587,7 +32587,7 @@
     "mercard_id": 3587,
     "prices": {
       "mercard": {
-        "price": 380,
+        "price": 280,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -32606,7 +32606,7 @@
     "mercard_id": 3588,
     "prices": {
       "mercard": {
-        "price": 380,
+        "price": 280,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -32712,7 +32712,7 @@
     "mercard_id": 3599,
     "prices": {
       "mercard": {
-        "price": 120,
+        "price": 80,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -32750,7 +32750,7 @@
     "mercard_id": 3598,
     "prices": {
       "mercard": {
-        "price": 280,
+        "price": 180,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -32846,7 +32846,7 @@
     "prices": {
       "mercard": {
         "price": 980,
-        "sold_out": true,
+        "sold_out": false,
         "date": "2026-12-29"
       }
     }
@@ -33130,7 +33130,7 @@
     "mercard_id": 3632,
     "prices": {
       "mercard": {
-        "price": 1080,
+        "price": 980,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -33206,7 +33206,7 @@
     "mercard_id": 3634,
     "prices": {
       "mercard": {
-        "price": 280,
+        "price": 380,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -33776,7 +33776,7 @@
     "mercard_id": 4345,
     "prices": {
       "mercard": {
-        "price": 180,
+        "price": 120,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -34061,7 +34061,7 @@
     "mercard_id": 4360,
     "prices": {
       "mercard": {
-        "price": 120,
+        "price": 80,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -34403,7 +34403,7 @@
     "mercard_id": 4378,
     "prices": {
       "mercard": {
-        "price": 120,
+        "price": 80,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -34460,7 +34460,7 @@
     "mercard_id": 4381,
     "prices": {
       "mercard": {
-        "price": 120,
+        "price": 80,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -34479,7 +34479,7 @@
     "mercard_id": 4382,
     "prices": {
       "mercard": {
-        "price": 120,
+        "price": 80,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -34612,7 +34612,7 @@
     "mercard_id": 4389,
     "prices": {
       "mercard": {
-        "price": 380,
+        "price": 280,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -34822,7 +34822,7 @@
     "prices": {
       "mercard": {
         "price": 120,
-        "sold_out": true,
+        "sold_out": false,
         "date": "2026-12-29"
       }
     }
@@ -34860,7 +34860,7 @@
     "prices": {
       "mercard": {
         "price": 280,
-        "sold_out": true,
+        "sold_out": false,
         "date": "2026-12-29"
       }
     }
@@ -35334,7 +35334,7 @@
     "mercard_id": 4427,
     "prices": {
       "mercard": {
-        "price": 580,
+        "price": 680,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -35752,7 +35752,7 @@
     "mercard_id": 4449,
     "prices": {
       "mercard": {
-        "price": 120,
+        "price": 80,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -36133,7 +36133,7 @@
     "prices": {
       "mercard": {
         "price": 380,
-        "sold_out": true,
+        "sold_out": false,
         "date": "2026-12-29"
       }
     }
@@ -36266,7 +36266,7 @@
     "prices": {
       "mercard": {
         "price": 580,
-        "sold_out": true,
+        "sold_out": false,
         "date": "2026-12-29"
       }
     }
@@ -36664,7 +36664,7 @@
     "mercard_id": 4256,
     "prices": {
       "mercard": {
-        "price": 280,
+        "price": 180,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -36702,7 +36702,7 @@
     "mercard_id": 4257,
     "prices": {
       "mercard": {
-        "price": 480,
+        "price": 380,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -36816,7 +36816,7 @@
     "mercard_id": 4261,
     "prices": {
       "mercard": {
-        "price": 880,
+        "price": 680,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -36911,7 +36911,7 @@
     "mercard_id": 4303,
     "prices": {
       "mercard": {
-        "price": 280,
+        "price": 180,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -37064,7 +37064,7 @@
     "prices": {
       "mercard": {
         "price": 280,
-        "sold_out": true,
+        "sold_out": false,
         "date": "2026-12-29"
       }
     }
@@ -37082,7 +37082,7 @@
     "mercard_id": 4268,
     "prices": {
       "mercard": {
-        "price": 380,
+        "price": 280,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -37254,7 +37254,7 @@
     "prices": {
       "mercard": {
         "price": 380,
-        "sold_out": true,
+        "sold_out": false,
         "date": "2026-12-29"
       }
     }
@@ -37310,7 +37310,7 @@
     "mercard_id": 4272,
     "prices": {
       "mercard": {
-        "price": 480,
+        "price": 380,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -37577,7 +37577,7 @@
     "prices": {
       "mercard": {
         "price": 580,
-        "sold_out": true,
+        "sold_out": false,
         "date": "2026-12-29"
       }
     }
@@ -37615,7 +37615,7 @@
     "prices": {
       "mercard": {
         "price": 580,
-        "sold_out": true,
+        "sold_out": false,
         "date": "2026-12-29"
       }
     }
@@ -37691,7 +37691,7 @@
     "prices": {
       "mercard": {
         "price": 580,
-        "sold_out": true,
+        "sold_out": false,
         "date": "2026-12-29"
       }
     }
@@ -37747,7 +37747,7 @@
     "mercard_id": 4321,
     "prices": {
       "mercard": {
-        "price": 180,
+        "price": 120,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -37785,7 +37785,7 @@
     "mercard_id": 4323,
     "prices": {
       "mercard": {
-        "price": 980,
+        "price": 880,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -37804,7 +37804,7 @@
     "mercard_id": 4324,
     "prices": {
       "mercard": {
-        "price": 380,
+        "price": 280,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -38233,7 +38233,7 @@
     "mercard_id": 3699,
     "prices": {
       "mercard": {
-        "price": 180,
+        "price": 120,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -38282,7 +38282,7 @@
     "mercard_id": 3700,
     "prices": {
       "mercard": {
-        "price": 180,
+        "price": 120,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -39244,7 +39244,7 @@
     "prices": {
       "mercard": {
         "price": 580,
-        "sold_out": true,
+        "sold_out": false,
         "date": "2026-12-29"
       }
     }
@@ -39433,7 +39433,7 @@
     "mercard_id": 4693,
     "prices": {
       "mercard": {
-        "price": 480,
+        "price": 580,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -40079,7 +40079,7 @@
     "mercard_id": 4732,
     "prices": {
       "mercard": {
-        "price": 1480,
+        "price": 1280,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -40156,7 +40156,7 @@
     "prices": {
       "mercard": {
         "price": 580,
-        "sold_out": true,
+        "sold_out": false,
         "date": "2026-12-29"
       }
     }
@@ -40235,7 +40235,7 @@
     "prices": {
       "mercard": {
         "price": 180,
-        "sold_out": true,
+        "sold_out": false,
         "date": "2026-12-29"
       }
     }
@@ -40273,7 +40273,7 @@
     "prices": {
       "mercard": {
         "price": 2480,
-        "sold_out": true,
+        "sold_out": false,
         "date": "2026-12-29"
       }
     }
@@ -40386,7 +40386,7 @@
     "mercard_id": 4737,
     "prices": {
       "mercard": {
-        "price": 1680,
+        "price": 1480,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -40444,7 +40444,7 @@
     "prices": {
       "mercard": {
         "price": 780,
-        "sold_out": true,
+        "sold_out": false,
         "date": "2026-12-29"
       }
     }
@@ -40463,7 +40463,7 @@
     "prices": {
       "mercard": {
         "price": 1380,
-        "sold_out": true,
+        "sold_out": false,
         "date": "2026-12-29"
       }
     }
@@ -41367,7 +41367,7 @@
     "prices": {
       "mercard": {
         "price": 680,
-        "sold_out": true,
+        "sold_out": false,
         "date": "2026-12-29"
       }
     }
@@ -41385,7 +41385,7 @@
     "mercard_id": 4829,
     "prices": {
       "mercard": {
-        "price": 280,
+        "price": 180,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -41480,7 +41480,7 @@
     "mercard_id": 4982,
     "prices": {
       "mercard": {
-        "price": 780,
+        "price": 680,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -43342,7 +43342,7 @@
     "mercard_id": 5080,
     "prices": {
       "mercard": {
-        "price": 880,
+        "price": 780,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -43799,7 +43799,7 @@
     "prices": {
       "mercard": {
         "price": 39800,
-        "sold_out": false,
+        "sold_out": true,
         "date": "2026-12-29"
       }
     }
@@ -44064,7 +44064,7 @@
     "mercard_id": 4878,
     "prices": {
       "mercard": {
-        "price": 6480,
+        "price": 4980,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -44083,7 +44083,7 @@
     "mercard_id": 4879,
     "prices": {
       "mercard": {
-        "price": 1780,
+        "price": 1480,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -44102,7 +44102,7 @@
     "mercard_id": 4880,
     "prices": {
       "mercard": {
-        "price": 5480,
+        "price": 4980,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -44464,7 +44464,7 @@
     "prices": {
       "mercard": {
         "price": 1080,
-        "sold_out": true,
+        "sold_out": false,
         "date": "2026-12-29"
       }
     }
@@ -44540,7 +44540,7 @@
     "prices": {
       "mercard": {
         "price": 380,
-        "sold_out": true,
+        "sold_out": false,
         "date": "2026-12-29"
       }
     }
@@ -46336,7 +46336,7 @@
     "mercard_id": 5269,
     "prices": {
       "mercard": {
-        "price": 1680,
+        "price": 1480,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -46556,7 +46556,7 @@
     "mercard_id": 5284,
     "prices": {
       "mercard": {
-        "price": 1080,
+        "price": 980,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -48316,7 +48316,7 @@
     "prices": {
       "mercard": {
         "price": 580,
-        "sold_out": true,
+        "sold_out": false,
         "date": "2026-12-29"
       }
     }
@@ -49417,7 +49417,7 @@
     "mercard_id": 2886,
     "prices": {
       "mercard": {
-        "price": 1580,
+        "price": 1480,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -50444,7 +50444,7 @@
     "prices": {
       "mercard": {
         "price": 2980,
-        "sold_out": true,
+        "sold_out": false,
         "date": "2026-12-29"
       }
     }
@@ -50512,7 +50512,7 @@
     "prices": {
       "mercard": {
         "price": 120,
-        "sold_out": true,
+        "sold_out": false,
         "date": "2026-12-29"
       }
     }
@@ -50531,7 +50531,7 @@
     "prices": {
       "mercard": {
         "price": 280,
-        "sold_out": true,
+        "sold_out": false,
         "date": "2026-12-29"
       }
     }
@@ -50656,7 +50656,7 @@
     "mercard_id": 5672,
     "prices": {
       "mercard": {
-        "price": 1280,
+        "price": 1080,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -50933,7 +50933,7 @@
     "mercard_id": 5847,
     "prices": {
       "mercard": {
-        "price": 280,
+        "price": 180,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -50990,7 +50990,7 @@
     "mercard_id": 5850,
     "prices": {
       "mercard": {
-        "price": 480,
+        "price": 380,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -51693,7 +51693,7 @@
     "mercard_id": 5887,
     "prices": {
       "mercard": {
-        "price": 120,
+        "price": 80,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -51731,7 +51731,7 @@
     "mercard_id": 5889,
     "prices": {
       "mercard": {
-        "price": 180,
+        "price": 120,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -51845,7 +51845,7 @@
     "mercard_id": 5895,
     "prices": {
       "mercard": {
-        "price": 120,
+        "price": 80,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -51940,7 +51940,7 @@
     "mercard_id": 5900,
     "prices": {
       "mercard": {
-        "price": 120,
+        "price": 80,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -52054,7 +52054,7 @@
     "mercard_id": 5906,
     "prices": {
       "mercard": {
-        "price": 120,
+        "price": 80,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -52662,7 +52662,7 @@
     "mercard_id": 5938,
     "prices": {
       "mercard": {
-        "price": 180,
+        "price": 120,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -52757,7 +52757,7 @@
     "mercard_id": 5943,
     "prices": {
       "mercard": {
-        "price": 880,
+        "price": 780,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -53469,8 +53469,8 @@
     "mercard_id": 5730,
     "prices": {
       "mercard": {
-        "price": 27800,
-        "sold_out": false,
+        "price": 29800,
+        "sold_out": true,
         "date": "2026-12-29"
       }
     }
@@ -53564,7 +53564,7 @@
     "mercard_id": 5741,
     "prices": {
       "mercard": {
-        "price": 3980,
+        "price": 3480,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -53888,7 +53888,7 @@
     "prices": {
       "mercard": {
         "price": 280,
-        "sold_out": true,
+        "sold_out": false,
         "date": "2026-12-29"
       }
     }
@@ -53945,7 +53945,7 @@
     "prices": {
       "mercard": {
         "price": 580,
-        "sold_out": true,
+        "sold_out": false,
         "date": "2026-12-29"
       }
     }
@@ -54686,7 +54686,7 @@
     "prices": {
       "mercard": {
         "price": 480,
-        "sold_out": true,
+        "sold_out": false,
         "date": "2026-12-29"
       }
     }
@@ -54913,7 +54913,7 @@
     "mercard_id": 5812,
     "prices": {
       "mercard": {
-        "price": 480,
+        "price": 380,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -54951,7 +54951,7 @@
     "mercard_id": 5814,
     "prices": {
       "mercard": {
-        "price": 980,
+        "price": 880,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -54989,7 +54989,7 @@
     "mercard_id": 5816,
     "prices": {
       "mercard": {
-        "price": 280,
+        "price": 180,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -55008,7 +55008,7 @@
     "mercard_id": 5817,
     "prices": {
       "mercard": {
-        "price": 480,
+        "price": 380,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -55160,7 +55160,7 @@
     "mercard_id": 5825,
     "prices": {
       "mercard": {
-        "price": 480,
+        "price": 380,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -55236,7 +55236,7 @@
     "mercard_id": 5829,
     "prices": {
       "mercard": {
-        "price": 380,
+        "price": 280,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -55388,7 +55388,7 @@
     "mercard_id": 5837,
     "prices": {
       "mercard": {
-        "price": 380,
+        "price": 280,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -55521,7 +55521,7 @@
     "mercard_id": 5844,
     "prices": {
       "mercard": {
-        "price": 280,
+        "price": 180,
         "sold_out": false,
         "date": "2026-12-29"
       }
@@ -55598,7 +55598,7 @@
     "prices": {
       "mercard": {
         "price": 2980,
-        "sold_out": true,
+        "sold_out": false,
         "date": "2026-12-29"
       }
     }
