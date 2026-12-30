@@ -25,8 +25,10 @@ function injectOG(html, { title, description, imageUrl, pageUrl, canonical }) {
 </head>`);
   }
   out = out.replace(/<meta property="og:url"[^>]*>/g, "");
-  out = out.replace(/<meta property="og:image"[^>]*>/g, "");
-  out = out.replace(/<meta name="twitter:image"[^>]*>/g, "");
+  if (imageUrl) {
+    out = out.replace(/<meta property="og:image"[^>]*>/g, "");
+    out = out.replace(/<meta name="twitter:image"[^>]*>/g, "");
+  }
   const extra = [
     `<meta property="og:url" content="${escapeHtml(pageUrl)}" />`,
     // imageUrl is built from URL params on some routes (?period=, ?event=, ?s=),
